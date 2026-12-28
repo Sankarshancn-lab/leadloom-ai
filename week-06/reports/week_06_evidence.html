@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>LeadLoom AI Week 6</title>
+    <style>body{font:16px/1.55 system-ui;color:#173044;background:#edf3f5;margin:0}main{max-width:900px;margin:auto;background:#fff;padding:36px}h1{line-height:1.2}h2{border-bottom:2px solid #cde1e6;padding-bottom:8px}header{background:#e6f4f4;border-left:5px solid #087f83;padding:20px}svg{max-width:480px;width:100%;display:block}.barline{display:grid;grid-template-columns:minmax(110px,180px) 1fr 72px;gap:8px;align-items:center;margin:14px 0}.track{background:#edf2f4;height:18px}.bar{background:#087f83;height:100%}pre{background:#f2f6f8;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere}@media(max-width:500px){main{padding:12px}.barline{grid-template-columns:110px 1fr 60px;font-size:12px}}</style>
+    <main><header><b>LEADLOOM AI · CYNARIS SOLUTIONS · WEEK 06</b><h1>Deep-dive analysis — refine and validate feature importance</h1><p>Sankarshan C N</p></header>
+    <h2>Methodology</h2><p>Recompute two training-period RFQ conversion observations independently from raw CSV and SQL, verify model logit reconstruction and coefficient/importance consistency, and analyze validation industry segments and a static-only sensitivity model. Do not use the test set to refine the frozen model.</p><h2>Validation sensitivity to feature availability</h2><div class="barline"><span>Full model</span><div class="track"><div class="bar" style="width:80.64%"></div></div><b>0.8064</b></div><div class="barline"><span>Static-only</span><div class="track"><div class="bar" style="width:61.55%"></div></div><b>0.6155</b></div><p>Both evaluated on the same validation cohort; the final test set is not reused.</p>
+    <h2>Computed evidence</h2><pre>RFQ 0: 733/3005 = 24.39%; SQL matches: True
+RFQ 7: 616/697 = 88.38%; SQL matches: True
+MET All six original features ranked
+MET Encoded coefficient count and reference/units match fitted model
+MET Independent logit reconstruction
+MET Validation permutation reproducible
+MET Two headline RFQ counts reconcile raw-to-SQL
+MET Scoring batch quality documented
+MET Feature timing and limitations documented
+Full validation AUC: 0.8064
+Static-only validation AUC: 0.6155
+Maximum probability reconstruction error: 0.0
+</pre><h2>Insights and limitations</h2><p>All 7/7 feature-importance checks are met. The static-only model drops validation AUC by 0.1908; confirm response time, RFQ count and website visits are available strictly before the scoring decision. If not, the full model is not deployment-ready. The sensitivity model is not a replacement for the accepted frozen model.</p>
+    <p>Data is synthetic. All findings depend on the documented split and feature-time assumptions.</p></main></html>

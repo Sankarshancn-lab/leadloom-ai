@@ -1,0 +1,9 @@
+test_coefficient_odds_ratios (test_importance.ImportanceTests.test_coefficient_odds_ratios) ... ok
+test_model_provenance (test_importance.ImportanceTests.test_model_provenance) ... ok
+test_new_quality (test_importance.ImportanceTests.test_new_quality) ... ok
+test_rankings_cover_all_features (test_importance.ImportanceTests.test_rankings_cover_all_features) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

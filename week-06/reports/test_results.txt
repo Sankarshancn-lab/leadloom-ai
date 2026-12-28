@@ -1,0 +1,9 @@
+test_model_and_permutation_reconstruction (test_deep_dive.DeepDiveTests.test_model_and_permutation_reconstruction) ... ok
+test_raw_reconciliation (test_deep_dive.DeepDiveTests.test_raw_reconciliation) ... ok
+test_sensitivity_scope_and_acceptance (test_deep_dive.DeepDiveTests.test_sensitivity_scope_and_acceptance) ... ok
+test_validation_segments_reconcile (test_deep_dive.DeepDiveTests.test_validation_segments_reconcile) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

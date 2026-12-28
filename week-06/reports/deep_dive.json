@@ -1,0 +1,177 @@
+{
+  "headline_raw": {
+    "0": {
+      "records": 3005,
+      "converted": 733,
+      "rate": 0.24392678868552412
+    },
+    "7": {
+      "records": 697,
+      "converted": 616,
+      "rate": 0.8837876614060258
+    }
+  },
+  "headline_sql": {
+    "0": {
+      "records": 3005,
+      "converted": 733,
+      "rate": 0.24392678868552412
+    },
+    "7": {
+      "records": 697,
+      "converted": 616,
+      "rate": 0.8837876614060258
+    }
+  },
+  "headline_reconciliation": true,
+  "max_probability_reconstruction_error": 0.0,
+  "max_coefficient_difference": 0.0,
+  "max_permutation_difference": 0.0,
+  "validation_auc": 0.8063788870703764,
+  "sensitivity": {
+    "full_feature_validation_auc": 0.8063788870703764,
+    "static_only_validation_metrics": {
+      "records": 2022,
+      "converted": 800,
+      "roc_auc": 0.6155349836333879,
+      "average_precision": 0.5090548802412506,
+      "brier_score": 0.2279438511417548,
+      "threshold": 0.6,
+      "accuracy": 0.6251236399604352,
+      "precision": 0.6721311475409836,
+      "recall": 0.1025,
+      "fpr": 0.03273322422258593,
+      "tn": 1182,
+      "fp": 40,
+      "fn": 718,
+      "tp": 82
+    },
+    "static_features": [
+      "industry",
+      "company_size",
+      "enquiry_type"
+    ],
+    "auc_difference": 0.19084390343698854
+  },
+  "validation_industry_segments": [
+    {
+      "industry": "Agriculture",
+      "records": 214,
+      "converted": 87,
+      "roc_auc": 0.84677346366187,
+      "average_precision": 0.8129222292958059,
+      "brier_score": 0.15666041873605557,
+      "threshold": 0.6,
+      "accuracy": 0.7663551401869159,
+      "precision": 0.8775510204081632,
+      "recall": 0.4942528735632184,
+      "fpr": 0.047244094488188976,
+      "tn": 121,
+      "fp": 6,
+      "fn": 44,
+      "tp": 43
+    },
+    {
+      "industry": "Construction",
+      "records": 396,
+      "converted": 164,
+      "roc_auc": 0.7820121951219512,
+      "average_precision": 0.7516011676050325,
+      "brier_score": 0.18283283182905968,
+      "threshold": 0.6,
+      "accuracy": 0.7196969696969697,
+      "precision": 0.8271604938271605,
+      "recall": 0.40853658536585363,
+      "fpr": 0.0603448275862069,
+      "tn": 218,
+      "fp": 14,
+      "fn": 97,
+      "tp": 67
+    },
+    {
+      "industry": "Healthcare",
+      "records": 190,
+      "converted": 68,
+      "roc_auc": 0.774228543876567,
+      "average_precision": 0.736241487052118,
+      "brier_score": 0.17412317112242104,
+      "threshold": 0.6,
+      "accuracy": 0.7473684210526316,
+      "precision": 0.7380952380952381,
+      "recall": 0.45588235294117646,
+      "fpr": 0.09016393442622951,
+      "tn": 111,
+      "fp": 11,
+      "fn": 37,
+      "tp": 31
+    },
+    {
+      "industry": "Manufacturing",
+      "records": 850,
+      "converted": 348,
+      "roc_auc": 0.8029691578513531,
+      "average_precision": 0.763858373719541,
+      "brier_score": 0.17491577788144028,
+      "threshold": 0.6,
+      "accuracy": 0.7270588235294118,
+      "precision": 0.8085106382978723,
+      "recall": 0.4367816091954023,
+      "fpr": 0.07171314741035857,
+      "tn": 466,
+      "fp": 36,
+      "fn": 196,
+      "tp": 152
+    },
+    {
+      "industry": "Retail",
+      "records": 372,
+      "converted": 133,
+      "roc_auc": 0.8354515997105736,
+      "average_precision": 0.7466781162656162,
+      "brier_score": 0.1570839638522162,
+      "threshold": 0.6,
+      "accuracy": 0.7634408602150538,
+      "precision": 0.8082191780821918,
+      "recall": 0.44360902255639095,
+      "fpr": 0.058577405857740586,
+      "tn": 225,
+      "fp": 14,
+      "fn": 74,
+      "tp": 59
+    }
+  ],
+  "acceptance_checklist": [
+    {
+      "check": "All six original features ranked",
+      "met": true
+    },
+    {
+      "check": "Encoded coefficient count and reference/units match fitted model",
+      "met": true
+    },
+    {
+      "check": "Independent logit reconstruction",
+      "met": true
+    },
+    {
+      "check": "Validation permutation reproducible",
+      "met": true
+    },
+    {
+      "check": "Two headline RFQ counts reconcile raw-to-SQL",
+      "met": true
+    },
+    {
+      "check": "Scoring batch quality documented",
+      "met": true
+    },
+    {
+      "check": "Feature timing and limitations documented",
+      "met": true
+    }
+  ],
+  "all_checks_met": true,
+  "scope": "Training raw reconciliation and validation sensitivity only. No changes to frozen model; no final test reuse.",
+  "assumptions": "RFQ count, response time and visits must precede prediction. Synthetic data; observational associations; segment sample sizes differ.",
+  "model_sha256": "e5d07d0abed08cff7041f2d2947852694fd065eb3fc96ce77be3e1f306b9e779"
+}

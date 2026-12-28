@@ -1,0 +1,8 @@
+check,met
+All six original features ranked,True
+Encoded coefficient count and reference/units match fitted model,True
+Independent logit reconstruction,True
+Validation permutation reproducible,True
+Two headline RFQ counts reconcile raw-to-SQL,True
+Scoring batch quality documented,True
+Feature timing and limitations documented,True

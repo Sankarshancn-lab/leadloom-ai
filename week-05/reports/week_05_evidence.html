@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>LeadLoom AI Week 5</title>
+    <style>body{font:16px/1.55 system-ui;color:#173044;background:#edf3f5;margin:0}main{max-width:900px;margin:auto;background:#fff;padding:36px}h1{line-height:1.2}h2{border-bottom:2px solid #cde1e6;padding-bottom:8px}header{background:#e6f4f4;border-left:5px solid #087f83;padding:20px}svg{max-width:480px;width:100%;display:block}.barline{display:grid;grid-template-columns:minmax(110px,180px) 1fr 72px;gap:8px;align-items:center;margin:14px 0}.track{background:#edf2f4;height:18px}.bar{background:#087f83;height:100%}pre{background:#f2f6f8;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere}@media(max-width:500px){main{padding:12px}.barline{grid-template-columns:110px 1fr 60px;font-size:12px}}</style>
+    <main><header><b>LEADLOOM AI · CYNARIS SOLUTIONS · WEEK 05</b><h1>Feature importance — plan and draft</h1><p>Sankarshan C N</p></header>
+    <h2>Methodology</h2><p>Which available lead characteristics best distinguish converted leads? Document encoded log-odds coefficients and odds ratios (categorical reference level or one training SD for numeric features), plus ten-repeat validation permutation importance measured as ROC-AUC drop. Profile the 5,000 new leads for blanks, duplicate IDs, category coverage and training-IQR flags. No deletion, clipping or imputation was justified. IQR flags are retained and not necessarily errors.</p><h2>Validation feature importance</h2><div class="barline"><span>rfq_count</span><div class="track"><div class="bar" style="width:100.00%"></div></div><b>+0.1762</b></div><div class="barline"><span>response_time_hours</span><div class="track"><div class="bar" style="width:30.35%"></div></div><b>+0.0535</b></div><div class="barline"><span>enquiry_type</span><div class="track"><div class="bar" style="width:26.15%"></div></div><b>+0.0461</b></div><div class="barline"><span>website_visits</span><div class="track"><div class="bar" style="width:14.52%"></div></div><b>+0.0256</b></div><div class="barline"><span>company_size</span><div class="track"><div class="bar" style="width:10.59%"></div></div><b>+0.0187</b></div><div class="barline"><span>industry</span><div class="track"><div class="bar" style="width:0.00%"></div></div><b>-0.0001</b></div><p>Mean ROC-AUC drop after shuffling each original feature; negative values shown numerically (not as positive bars).</p>
+    <h2>Computed evidence</h2><pre>Original-feature permutation importance (validation AUC drop)
+rfq_count              +0.17623 ± 0.00886
+response_time_hours    +0.05349 ± 0.00502
+enquiry_type           +0.04608 ± 0.00478
+website_visits         +0.02559 ± 0.00309
+company_size           +0.01866 ± 0.00319
+industry               -0.00014 ± 0.00059
+
+Coefficient evidence (log-odds and odds ratios)
+industry Construction Agriculture -0.0363 0.9643
+industry Healthcare Agriculture 0.134 1.1434
+industry Manufacturing Agriculture 0.0357 1.0363
+industry Retail Agriculture -0.0925 0.9117
+company_size Micro Medium -0.8629 0.4219
+company_size Small Medium -0.8651 0.421
+enquiry_type Partnership Bulk quote -1.0415 0.3529
+enquiry_type Product info Bulk quote -0.9021 0.4057
+enquiry_type Sample request Bulk quote -0.9816 0.3747
+response_time_hours numeric 1 training SD (8.99312 raw units) -0.5054 0.6033
+rfq_count numeric 1 training SD (2.04202 raw units) 1.0446 2.8422
+website_visits numeric 1 training SD (8.60195 raw units) 0.3107 1.3644
+
+Scoring file quality: {&#x27;records&#x27;: 5000, &#x27;missing_by_column&#x27;: {&#x27;lead_id&#x27;: 0, &#x27;industry&#x27;: 0, &#x27;company_size&#x27;: 0, &#x27;enquiry_type&#x27;: 0, &#x27;response_time_hours&#x27;: 0, &#x27;rfq_count&#x27;: 0, &#x27;website_visits&#x27;: 0}, &#x27;duplicate_ids&#x27;: 0, &#x27;unseen_categories_vs_training&#x27;: {&#x27;industry&#x27;: [], &#x27;company_size&#x27;: [], &#x27;enquiry_type&#x27;: []}, &#x27;numeric&#x27;: {&#x27;response_time_hours&#x27;: {&#x27;min&#x27;: 0.2, &#x27;max&#x27;: 54.05, &#x27;mean&#x27;: 12.493524000000003, &#x27;train_iqr_lower&#x27;: -14.39, &#x27;train_iqr_upper&#x27;: 38.650000000000006, &#x27;iqr_flags&#x27;: 17}, &#x27;rfq_count&#x27;: {&#x27;min&#x27;: 0.0, &#x27;max&#x27;: 7.0, &#x27;mean&#x27;: 1.6562, &#x27;train_iqr_lower&#x27;: -3.0, &#x27;train_iqr_upper&#x27;: 5.0, &#x27;iqr_flags&#x27;: 479}, &#x27;website_visits&#x27;: {&#x27;min&#x27;: 1.0, &#x27;max&#x27;: 30.0, &#x27;mean&#x27;: 15.5958, &#x27;train_iqr_lower&#x27;: -14.5, &#x27;train_iqr_upper&#x27;: 45.5, &#x27;iqr_flags&#x27;: 0}}, &#x27;sha256&#x27;: &#x27;43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef&#x27;, &#x27;handling&#x27;: &#x27;No rows imputed, deleted or capped. IQR flags are retained.&#x27;}
+</pre><h2>Insights and limitations</h2><p>Highest observed validation permutation importance: rfq_count (mean AUC drop 0.1762). This is evidence of predictive contribution, not a causal effect. A small or negative permutation result indicates little measurable incremental contribution in this validation sample, not proof of no business value. Coefficient directions depend on coding, scaling and other predictors. Checklist for next week: six inputs ranked; coefficient mappings and odds ratios verified; permutation reproducible; two raw-source headlines reconciled; scoring-file quality and assumptions documented.</p>
+    <p>Data is synthetic. All findings depend on the documented split and feature-time assumptions.</p></main></html>

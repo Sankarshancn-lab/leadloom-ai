@@ -1,0 +1,177 @@
+{
+  "validation_records": 2022,
+  "validation_auc": 0.8063788870703764,
+  "coefficients": [
+    {
+      "feature": "industry",
+      "level": "Construction",
+      "reference_or_unit": "Agriculture",
+      "coefficient": -0.03631092472610741,
+      "odds_ratio": 0.9643404095871546
+    },
+    {
+      "feature": "industry",
+      "level": "Healthcare",
+      "reference_or_unit": "Agriculture",
+      "coefficient": 0.13404316189119173,
+      "odds_ratio": 1.1434421717061742
+    },
+    {
+      "feature": "industry",
+      "level": "Manufacturing",
+      "reference_or_unit": "Agriculture",
+      "coefficient": 0.03570186730509589,
+      "odds_ratio": 1.0363468315557378
+    },
+    {
+      "feature": "industry",
+      "level": "Retail",
+      "reference_or_unit": "Agriculture",
+      "coefficient": -0.09247634511061918,
+      "odds_ratio": 0.9116707761807616
+    },
+    {
+      "feature": "company_size",
+      "level": "Micro",
+      "reference_or_unit": "Medium",
+      "coefficient": -0.8629166944141838,
+      "odds_ratio": 0.4219296460296823
+    },
+    {
+      "feature": "company_size",
+      "level": "Small",
+      "reference_or_unit": "Medium",
+      "coefficient": -0.8650999779279933,
+      "odds_ratio": 0.42100945886976954
+    },
+    {
+      "feature": "enquiry_type",
+      "level": "Partnership",
+      "reference_or_unit": "Bulk quote",
+      "coefficient": -1.0414679417782353,
+      "odds_ratio": 0.3529362116995994
+    },
+    {
+      "feature": "enquiry_type",
+      "level": "Product info",
+      "reference_or_unit": "Bulk quote",
+      "coefficient": -0.9021294054660844,
+      "odds_ratio": 0.4057048291990329
+    },
+    {
+      "feature": "enquiry_type",
+      "level": "Sample request",
+      "reference_or_unit": "Bulk quote",
+      "coefficient": -0.981582330240967,
+      "odds_ratio": 0.3747177023483429
+    },
+    {
+      "feature": "response_time_hours",
+      "level": "numeric",
+      "reference_or_unit": "1 training SD (8.99312 raw units)",
+      "coefficient": -0.5053626197970617,
+      "odds_ratio": 0.6032867720313727
+    },
+    {
+      "feature": "rfq_count",
+      "level": "numeric",
+      "reference_or_unit": "1 training SD (2.04202 raw units)",
+      "coefficient": 1.0445766322945134,
+      "odds_ratio": 2.842194975332749
+    },
+    {
+      "feature": "website_visits",
+      "level": "numeric",
+      "reference_or_unit": "1 training SD (8.60195 raw units)",
+      "coefficient": 0.31068574539841476,
+      "odds_ratio": 1.3643603972766822
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "rfq_count",
+      "mean_auc_drop": 0.17622570581014735,
+      "std_auc_drop": 0.008856742223493983,
+      "repeats": 10
+    },
+    {
+      "feature": "response_time_hours",
+      "mean_auc_drop": 0.05349145867430442,
+      "std_auc_drop": 0.005015633312066254,
+      "repeats": 10
+    },
+    {
+      "feature": "enquiry_type",
+      "mean_auc_drop": 0.04607963379705397,
+      "std_auc_drop": 0.004781168036461957,
+      "repeats": 10
+    },
+    {
+      "feature": "website_visits",
+      "mean_auc_drop": 0.025585362111292954,
+      "std_auc_drop": 0.0030901418447368055,
+      "repeats": 10
+    },
+    {
+      "feature": "company_size",
+      "mean_auc_drop": 0.018663972995090018,
+      "std_auc_drop": 0.0031949795119744166,
+      "repeats": 10
+    },
+    {
+      "feature": "industry",
+      "mean_auc_drop": -0.00014274754500822606,
+      "std_auc_drop": 0.0005936181847264827,
+      "repeats": 10
+    }
+  ],
+  "new_lead_quality": {
+    "records": 5000,
+    "missing_by_column": {
+      "lead_id": 0,
+      "industry": 0,
+      "company_size": 0,
+      "enquiry_type": 0,
+      "response_time_hours": 0,
+      "rfq_count": 0,
+      "website_visits": 0
+    },
+    "duplicate_ids": 0,
+    "unseen_categories_vs_training": {
+      "industry": [],
+      "company_size": [],
+      "enquiry_type": []
+    },
+    "numeric": {
+      "response_time_hours": {
+        "min": 0.2,
+        "max": 54.05,
+        "mean": 12.493524000000003,
+        "train_iqr_lower": -14.39,
+        "train_iqr_upper": 38.650000000000006,
+        "iqr_flags": 17
+      },
+      "rfq_count": {
+        "min": 0.0,
+        "max": 7.0,
+        "mean": 1.6562,
+        "train_iqr_lower": -3.0,
+        "train_iqr_upper": 5.0,
+        "iqr_flags": 479
+      },
+      "website_visits": {
+        "min": 1.0,
+        "max": 30.0,
+        "mean": 15.5958,
+        "train_iqr_lower": -14.5,
+        "train_iqr_upper": 45.5,
+        "iqr_flags": 0
+      }
+    },
+    "sha256": "43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef",
+    "handling": "No rows imputed, deleted or capped. IQR flags are retained."
+  },
+  "method": "Encoded log-odds coefficients and original-feature permutation ROC-AUC drop, validation only.",
+  "limits": "Association, not causation; correlated predictors can mask importance. Confirm feature timing.",
+  "model_sha256": "e5d07d0abed08cff7041f2d2947852694fd065eb3fc96ce77be3e1f306b9e779"
+}

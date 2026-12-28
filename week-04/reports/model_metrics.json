@@ -1,0 +1,84 @@
+{
+  "model": "logistic regression",
+  "features": [
+    "industry",
+    "company_size",
+    "enquiry_type",
+    "response_time_hours",
+    "rfq_count",
+    "website_visits"
+  ],
+  "parameters": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "seed": 42
+  },
+  "source_hashes": {
+    "p207_leads.csv": "ca97523f35c6bfe279d8a89b7d1e39eadb52f8a1b34eab924c7c5601f8973b44",
+    "p207_new_leads_to_score.csv": "43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef"
+  },
+  "raw_database_reconciled": true,
+  "model_sha256": "e5d07d0abed08cff7041f2d2947852694fd065eb3fc96ce77be3e1f306b9e779",
+  "database_sha256": "2b069c72476a8b90f43058038d03988dc525a92f47eb777d98066f5c2753958c",
+  "split_disjoint": true,
+  "metrics": {
+    "training": {
+      "records": 7960,
+      "converted": 3175,
+      "roc_auc": 0.7910680193189017,
+      "average_precision": 0.7369719304626581,
+      "brier_score": 0.17800952050344362,
+      "threshold": 0.6,
+      "accuracy": 0.7243718592964824,
+      "precision": 0.7850087158628705,
+      "recall": 0.42551181102362207,
+      "fpr": 0.07732497387669801,
+      "tn": 4415,
+      "fp": 370,
+      "fn": 1824,
+      "tp": 1351
+    },
+    "validation": {
+      "records": 2022,
+      "converted": 800,
+      "roc_auc": 0.8063788870703764,
+      "average_precision": 0.7600822374691502,
+      "brier_score": 0.17117911932706836,
+      "threshold": 0.6,
+      "accuracy": 0.73837784371909,
+      "precision": 0.812933025404157,
+      "recall": 0.44,
+      "fpr": 0.0662847790507365,
+      "tn": 1141,
+      "fp": 81,
+      "fn": 448,
+      "tp": 352
+    },
+    "test": {
+      "records": 2018,
+      "converted": 798,
+      "roc_auc": 0.7972051029212375,
+      "average_precision": 0.7347592514198995,
+      "brier_score": 0.1761267499998853,
+      "threshold": 0.6,
+      "accuracy": 0.7234886025768087,
+      "precision": 0.7631578947368421,
+      "recall": 0.43609022556390975,
+      "fpr": 0.08852459016393442,
+      "tn": 1112,
+      "fp": 108,
+      "fn": 450,
+      "tp": 348
+    }
+  },
+  "acceptance": {
+    "test_auc_at_least_0_72": true,
+    "test_fpr_below_0_25_at_score_60": true
+  },
+  "notes": [
+    "Fixed model specification; training-only preprocessing.",
+    "No test-set tuning or threshold selection; threshold fixed by brief.",
+    "Feature timing is assumed; synthetic data cannot establish real-world generalization."
+  ]
+}

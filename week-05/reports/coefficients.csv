@@ -1,0 +1,13 @@
+feature,level,reference_or_unit,coefficient,odds_ratio
+industry,Construction,Agriculture,-0.03631092472610741,0.9643404095871546
+industry,Healthcare,Agriculture,0.13404316189119173,1.1434421717061742
+industry,Manufacturing,Agriculture,0.03570186730509589,1.0363468315557378
+industry,Retail,Agriculture,-0.09247634511061918,0.9116707761807616
+company_size,Micro,Medium,-0.8629166944141838,0.4219296460296823
+company_size,Small,Medium,-0.8650999779279933,0.42100945886976954
+enquiry_type,Partnership,Bulk quote,-1.0414679417782353,0.3529362116995994
+enquiry_type,Product info,Bulk quote,-0.9021294054660844,0.4057048291990329
+enquiry_type,Sample request,Bulk quote,-0.981582330240967,0.3747177023483429
+response_time_hours,numeric,1 training SD (8.99312 raw units),-0.5053626197970617,0.6032867720313727
+rfq_count,numeric,1 training SD (2.04202 raw units),1.0445766322945134,2.842194975332749
+website_visits,numeric,1 training SD (8.60195 raw units),0.31068574539841476,1.3643603972766822
