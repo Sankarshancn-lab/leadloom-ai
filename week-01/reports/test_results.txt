@@ -1,0 +1,11 @@
+test_all_sources (test_audit.InventoryTests.test_all_sources) ... ok
+test_completeness (test_audit.InventoryTests.test_completeness) ... ok
+test_expected_row_counts (test_audit.InventoryTests.test_expected_row_counts) ... ok
+test_label_and_date_coverage (test_audit.InventoryTests.test_label_and_date_coverage) ... ok
+test_scoring_contract (test_audit.InventoryTests.test_scoring_contract) ... ok
+test_unique_keys_and_rows (test_audit.InventoryTests.test_unique_keys_and_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

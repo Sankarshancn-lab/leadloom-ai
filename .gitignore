@@ -1,0 +1,17 @@
+# LeadLoom AI private data and generated artifacts
+/.venv/
+/data/raw/
+/data/processed/
+/artifacts/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.log

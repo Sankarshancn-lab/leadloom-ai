@@ -1,0 +1,20 @@
+{
+  "input_sha256": {
+    "p207_leads.csv": "ca97523f35c6bfe279d8a89b7d1e39eadb52f8a1b34eab924c7c5601f8973b44",
+    "p207_new_leads_to_score.csv": "43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef"
+  },
+  "row_counts": {
+    "historical_leads": 12000,
+    "new_leads": 5000,
+    "training_leads": 7960,
+    "validation_leads": 2022,
+    "test_leads": 2018
+  },
+  "sqlite_version": "3.45.1",
+  "split_policy": {
+    "training_before": "2026-08-01",
+    "validation_before": "2026-10-01"
+  },
+  "raw_modified": false,
+  "integrity_check": "ok"
+}

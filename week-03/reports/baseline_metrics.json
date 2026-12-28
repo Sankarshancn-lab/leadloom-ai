@@ -1,0 +1,117 @@
+{
+  "historical_kpis": {
+    "leads": 12000,
+    "converted": 4773,
+    "not_converted": 7227,
+    "conversion_rate": 0.39775,
+    "mean_response_hours": 12.699121666666667,
+    "mean_rfqs": 1.5985833333333332,
+    "mean_visits": 15.58675
+  },
+  "training_industry": [
+    {
+      "industry": "Agriculture",
+      "leads": 807,
+      "converted": 335,
+      "conversion_rate": 0.41511771995043373
+    },
+    {
+      "industry": "Construction",
+      "leads": 1628,
+      "converted": 625,
+      "conversion_rate": 0.38390663390663393
+    },
+    {
+      "industry": "Healthcare",
+      "leads": 795,
+      "converted": 347,
+      "conversion_rate": 0.43647798742138366
+    },
+    {
+      "industry": "Manufacturing",
+      "leads": 3123,
+      "converted": 1253,
+      "conversion_rate": 0.40121677873839257
+    },
+    {
+      "industry": "Retail",
+      "leads": 1607,
+      "converted": 615,
+      "conversion_rate": 0.3827006845052894
+    }
+  ],
+  "monthly_leads": [
+    {
+      "month": "2025-12",
+      "leads": 1006
+    },
+    {
+      "month": "2026-01",
+      "leads": 1048
+    },
+    {
+      "month": "2026-02",
+      "leads": 916
+    },
+    {
+      "month": "2026-03",
+      "leads": 1027
+    },
+    {
+      "month": "2026-04",
+      "leads": 973
+    },
+    {
+      "month": "2026-05",
+      "leads": 1023
+    },
+    {
+      "month": "2026-06",
+      "leads": 977
+    },
+    {
+      "month": "2026-07",
+      "leads": 990
+    },
+    {
+      "month": "2026-08",
+      "leads": 1012
+    },
+    {
+      "month": "2026-09",
+      "leads": 1010
+    },
+    {
+      "month": "2026-10",
+      "leads": 1013
+    },
+    {
+      "month": "2026-11",
+      "leads": 1005
+    }
+  ],
+  "training": {
+    "count": 7960,
+    "positives": 3175
+  },
+  "validation": {
+    "count": 2022,
+    "positives": 800
+  },
+  "constant_baseline": {
+    "method": "constant training prevalence",
+    "training_probability": 0.39886934673366836,
+    "evaluation_split": "validation",
+    "roc_auc": 0.5,
+    "threshold": 0.6,
+    "tp": 0,
+    "fp": 0,
+    "tn": 1222,
+    "fn": 800,
+    "fpr": 0.0,
+    "recall": 0.0,
+    "precision": null,
+    "accuracy": 0.6043521266073195,
+    "note": "A constant score has ROC-AUC 0.5 when both validation classes exist. Zero FPR can coexist with zero recall; this is not a useful classifier."
+  }
+}

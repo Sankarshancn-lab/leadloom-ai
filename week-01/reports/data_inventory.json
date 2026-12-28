@@ -1,0 +1,215 @@
+{
+  "inventory": {
+    "p207_leads.csv": {
+      "role": "primary training source",
+      "rows": 12000,
+      "columns": [
+        "lead_id",
+        "created_date",
+        "industry",
+        "company_size",
+        "enquiry_type",
+        "response_time_hours",
+        "rfq_count",
+        "website_visits",
+        "converted"
+      ],
+      "key": "lead_id",
+      "missing_by_column": {
+        "lead_id": 0,
+        "created_date": 0,
+        "industry": 0,
+        "company_size": 0,
+        "enquiry_type": 0,
+        "response_time_hours": 0,
+        "rfq_count": 0,
+        "website_visits": 0,
+        "converted": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_keys": 0,
+      "sha256": "ca97523f35c6bfe279d8a89b7d1e39eadb52f8a1b34eab924c7c5601f8973b44"
+    },
+    "p207_new_leads_to_score.csv": {
+      "role": "primary scoring source",
+      "rows": 5000,
+      "columns": [
+        "lead_id",
+        "industry",
+        "company_size",
+        "enquiry_type",
+        "response_time_hours",
+        "rfq_count",
+        "website_visits"
+      ],
+      "key": "lead_id",
+      "missing_by_column": {
+        "lead_id": 0,
+        "industry": 0,
+        "company_size": 0,
+        "enquiry_type": 0,
+        "response_time_hours": 0,
+        "rfq_count": 0,
+        "website_visits": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_keys": 0,
+      "sha256": "43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef"
+    },
+    "da_b2b_orders.csv": {
+      "role": "supplementary, not joined",
+      "rows": 600,
+      "columns": [
+        "order_id",
+        "buyer_id",
+        "seller_id",
+        "category",
+        "order_date",
+        "quantity_units",
+        "unit_price_inr",
+        "total_value_inr",
+        "payment_terms",
+        "delivery_days",
+        "on_time_delivery",
+        "return_qty",
+        "repeat_buyer"
+      ],
+      "key": "order_id",
+      "missing_by_column": {
+        "order_id": 0,
+        "buyer_id": 0,
+        "seller_id": 0,
+        "category": 0,
+        "order_date": 0,
+        "quantity_units": 0,
+        "unit_price_inr": 0,
+        "total_value_inr": 0,
+        "payment_terms": 0,
+        "delivery_days": 0,
+        "on_time_delivery": 0,
+        "return_qty": 0,
+        "repeat_buyer": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_keys": 0,
+      "sha256": "1c63c24f70bd58ead0cb946589bc92983b2f53d23b177e3e6c5ebd1439966ca7"
+    },
+    "da_customer_profiles.csv": {
+      "role": "supplementary, not joined",
+      "rows": 200,
+      "columns": [
+        "Customer_ID",
+        "City",
+        "Age_Band",
+        "Gender",
+        "Acquisition_Channel",
+        "First_Purchase_Date",
+        "Total_Orders",
+        "Total_Revenue",
+        "Last_Purchase_Date",
+        "Churned"
+      ],
+      "key": "Customer_ID",
+      "missing_by_column": {
+        "Customer_ID": 0,
+        "City": 0,
+        "Age_Band": 0,
+        "Gender": 0,
+        "Acquisition_Channel": 0,
+        "First_Purchase_Date": 0,
+        "Total_Orders": 0,
+        "Total_Revenue": 0,
+        "Last_Purchase_Date": 0,
+        "Churned": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_keys": 0,
+      "sha256": "e195c851851d548a375da8a164ecfe20568af07f5abd4dce319d36b6315103ad"
+    },
+    "da_product_catalogue.csv": {
+      "role": "supplementary, not joined",
+      "rows": 50,
+      "columns": [
+        "Product_ID",
+        "Name",
+        "Category",
+        "MRP",
+        "COGS",
+        "Stock_Units",
+        "Avg_Monthly_Sales"
+      ],
+      "key": "Product_ID",
+      "missing_by_column": {
+        "Product_ID": 0,
+        "Name": 0,
+        "Category": 0,
+        "MRP": 0,
+        "COGS": 0,
+        "Stock_Units": 0,
+        "Avg_Monthly_Sales": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_keys": 0,
+      "sha256": "6f22a897c612d1cd991718b364f8818e7ce439851ed8d22b5025476e75c1d1b6"
+    }
+  },
+  "dictionary": {
+    "name": "p207_data_dictionary.md",
+    "sha256": "f47060de90677af1f9ec0b25c8039c9befedd461a1954bf1a6601aafbf6b1ea8",
+    "data_provenance": "Synthetic seeded training data per dictionary"
+  },
+  "project_checks": {
+    "historical_count": 12000,
+    "new_count": 5000,
+    "historical_min_date": "2025-12-01",
+    "historical_max_date": "2026-11-30",
+    "distinct_historical_dates": 365,
+    "historical_month_counts": {
+      "2025-12": 1006,
+      "2026-01": 1048,
+      "2026-02": 916,
+      "2026-03": 1027,
+      "2026-04": 973,
+      "2026-05": 1023,
+      "2026-06": 977,
+      "2026-07": 990,
+      "2026-08": 1012,
+      "2026-09": 1010,
+      "2026-10": 1013,
+      "2026-11": 1005
+    },
+    "label_counts": {
+      "0": 7227,
+      "1": 4773
+    },
+    "conversion_rate": 0.39775,
+    "overlapping_lead_ids": 0,
+    "repeated_historical_feature_vectors": 185,
+    "matching_feature_schema": true,
+    "categorical_values": {
+      "industry": [
+        "Agriculture",
+        "Construction",
+        "Healthcare",
+        "Manufacturing",
+        "Retail"
+      ],
+      "company_size": [
+        "Medium",
+        "Micro",
+        "Small"
+      ],
+      "enquiry_type": [
+        "Bulk quote",
+        "Partnership",
+        "Product info",
+        "Sample request"
+      ]
+    },
+    "new_unseen_categories": {
+      "industry": [],
+      "company_size": [],
+      "enquiry_type": []
+    }
+  }
+}

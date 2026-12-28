@@ -1,0 +1,918 @@
+{
+  "sources": {
+    "p207_leads.csv": {
+      "rows": 12000,
+      "columns": 9,
+      "key": "lead_id",
+      "duplicate_keys": 0,
+      "duplicate_rows": 0,
+      "sha256": "ca97523f35c6bfe279d8a89b7d1e39eadb52f8a1b34eab924c7c5601f8973b44",
+      "fields": [
+        {
+          "column": "lead_id",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 12000
+        },
+        {
+          "column": "created_date",
+          "dtype": "date",
+          "null_count": 0,
+          "unique_nonblank": 365
+        },
+        {
+          "column": "industry",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 5
+        },
+        {
+          "column": "company_size",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 3
+        },
+        {
+          "column": "enquiry_type",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 4
+        },
+        {
+          "column": "response_time_hours",
+          "dtype": "number",
+          "null_count": 0,
+          "unique_nonblank": 3158
+        },
+        {
+          "column": "rfq_count",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 5
+        },
+        {
+          "column": "website_visits",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 30
+        },
+        {
+          "column": "converted",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 2
+        }
+      ]
+    },
+    "p207_new_leads_to_score.csv": {
+      "rows": 5000,
+      "columns": 7,
+      "key": "lead_id",
+      "duplicate_keys": 0,
+      "duplicate_rows": 0,
+      "sha256": "43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef",
+      "fields": [
+        {
+          "column": "lead_id",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 5000
+        },
+        {
+          "column": "industry",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 5
+        },
+        {
+          "column": "company_size",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 3
+        },
+        {
+          "column": "enquiry_type",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 4
+        },
+        {
+          "column": "response_time_hours",
+          "dtype": "number",
+          "null_count": 0,
+          "unique_nonblank": 2326
+        },
+        {
+          "column": "rfq_count",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 5
+        },
+        {
+          "column": "website_visits",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 30
+        }
+      ]
+    },
+    "da_b2b_orders.csv": {
+      "rows": 600,
+      "columns": 13,
+      "key": "order_id",
+      "duplicate_keys": 0,
+      "duplicate_rows": 0,
+      "sha256": "1c63c24f70bd58ead0cb946589bc92983b2f53d23b177e3e6c5ebd1439966ca7",
+      "fields": [
+        {
+          "column": "order_id",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 600
+        },
+        {
+          "column": "buyer_id",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 187
+        },
+        {
+          "column": "seller_id",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 80
+        },
+        {
+          "column": "category",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 10
+        },
+        {
+          "column": "order_date",
+          "dtype": "date",
+          "null_count": 0,
+          "unique_nonblank": 396
+        },
+        {
+          "column": "quantity_units",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 568
+        },
+        {
+          "column": "unit_price_inr",
+          "dtype": "number",
+          "null_count": 0,
+          "unique_nonblank": 600
+        },
+        {
+          "column": "total_value_inr",
+          "dtype": "number",
+          "null_count": 0,
+          "unique_nonblank": 600
+        },
+        {
+          "column": "payment_terms",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 5
+        },
+        {
+          "column": "delivery_days",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 43
+        },
+        {
+          "column": "on_time_delivery",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 2
+        },
+        {
+          "column": "return_qty",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 51
+        },
+        {
+          "column": "repeat_buyer",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 2
+        }
+      ]
+    },
+    "da_customer_profiles.csv": {
+      "rows": 200,
+      "columns": 10,
+      "key": "Customer_ID",
+      "duplicate_keys": 0,
+      "duplicate_rows": 0,
+      "sha256": "e195c851851d548a375da8a164ecfe20568af07f5abd4dce319d36b6315103ad",
+      "fields": [
+        {
+          "column": "Customer_ID",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 200
+        },
+        {
+          "column": "City",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 6
+        },
+        {
+          "column": "Age_Band",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 5
+        },
+        {
+          "column": "Gender",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 2
+        },
+        {
+          "column": "Acquisition_Channel",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 4
+        },
+        {
+          "column": "First_Purchase_Date",
+          "dtype": "date",
+          "null_count": 0,
+          "unique_nonblank": 176
+        },
+        {
+          "column": "Total_Orders",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 20
+        },
+        {
+          "column": "Total_Revenue",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 199
+        },
+        {
+          "column": "Last_Purchase_Date",
+          "dtype": "date",
+          "null_count": 0,
+          "unique_nonblank": 151
+        },
+        {
+          "column": "Churned",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 2
+        }
+      ]
+    },
+    "da_product_catalogue.csv": {
+      "rows": 50,
+      "columns": 7,
+      "key": "Product_ID",
+      "duplicate_keys": 0,
+      "duplicate_rows": 0,
+      "sha256": "6f22a897c612d1cd991718b364f8818e7ce439851ed8d22b5025476e75c1d1b6",
+      "fields": [
+        {
+          "column": "Product_ID",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 50
+        },
+        {
+          "column": "Name",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 50
+        },
+        {
+          "column": "Category",
+          "dtype": "text",
+          "null_count": 0,
+          "unique_nonblank": 5
+        },
+        {
+          "column": "MRP",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 50
+        },
+        {
+          "column": "COGS",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 50
+        },
+        {
+          "column": "Stock_Units",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 48
+        },
+        {
+          "column": "Avg_Monthly_Sales",
+          "dtype": "integer",
+          "null_count": 0,
+          "unique_nonblank": 44
+        }
+      ]
+    }
+  },
+  "dictionary_sha256": "f47060de90677af1f9ec0b25c8039c9befedd461a1954bf1a6601aafbf6b1ea8",
+  "historical": {
+    "records": 12000,
+    "date_start": "2025-12-01",
+    "date_end": "2026-11-30",
+    "monthly_counts": {
+      "2025-12": 1006,
+      "2026-01": 1048,
+      "2026-02": 916,
+      "2026-03": 1027,
+      "2026-04": 973,
+      "2026-05": 1023,
+      "2026-06": 977,
+      "2026-07": 990,
+      "2026-08": 1012,
+      "2026-09": 1010,
+      "2026-10": 1013,
+      "2026-11": 1005
+    },
+    "target_counts": {
+      "1": 4773,
+      "0": 7227
+    }
+  },
+  "new": {
+    "records": 5000
+  },
+  "development": {
+    "records": 7960,
+    "cutoff_exclusive": "2026-08-01",
+    "converted": 3175
+  },
+  "numeric": {
+    "historical": {
+      "response_time_hours": {
+        "count": 12000,
+        "min": 0.2,
+        "q1": 5.44,
+        "median": 12.09,
+        "q3": 18.78,
+        "max": 49.91,
+        "mean": 12.699121666666667,
+        "std_sample": 8.999066433705984,
+        "iqr_outliers": 47
+      },
+      "rfq_count": {
+        "count": 12000,
+        "min": 0,
+        "q1": 0.0,
+        "median": 1.0,
+        "q3": 2.0,
+        "max": 7,
+        "mean": 1.5985833333333332,
+        "std_sample": 2.0252052853376457,
+        "iqr_outliers": 1021
+      },
+      "website_visits": {
+        "count": 12000,
+        "min": 1,
+        "q1": 8.0,
+        "median": 16.0,
+        "q3": 23.0,
+        "max": 30,
+        "mean": 15.58675,
+        "std_sample": 8.592164640644075,
+        "iqr_outliers": 0
+      }
+    },
+    "new": {
+      "response_time_hours": {
+        "count": 5000,
+        "min": 0.2,
+        "q1": 5.04,
+        "median": 11.95,
+        "q3": 18.74,
+        "max": 54.05,
+        "mean": 12.493524,
+        "std_sample": 9.019447623247762,
+        "iqr_outliers": 16
+      },
+      "rfq_count": {
+        "count": 5000,
+        "min": 0,
+        "q1": 0.0,
+        "median": 1.0,
+        "q3": 2.0,
+        "max": 7,
+        "mean": 1.6562,
+        "std_sample": 2.0876956805652807,
+        "iqr_outliers": 479
+      },
+      "website_visits": {
+        "count": 5000,
+        "min": 1,
+        "q1": 8.0,
+        "median": 16.0,
+        "q3": 23.0,
+        "max": 30,
+        "mean": 15.5958,
+        "std_sample": 8.615176528273967,
+        "iqr_outliers": 0
+      }
+    }
+  },
+  "distributions": {
+    "historical": {
+      "industry": [
+        {
+          "group": "Agriculture",
+          "count": 1221,
+          "share": 0.10175
+        },
+        {
+          "group": "Construction",
+          "count": 2421,
+          "share": 0.20175
+        },
+        {
+          "group": "Healthcare",
+          "count": 1170,
+          "share": 0.0975
+        },
+        {
+          "group": "Manufacturing",
+          "count": 4775,
+          "share": 0.39791666666666664
+        },
+        {
+          "group": "Retail",
+          "count": 2413,
+          "share": 0.20108333333333334
+        }
+      ],
+      "company_size": [
+        {
+          "group": "Medium",
+          "count": 2397,
+          "share": 0.19975
+        },
+        {
+          "group": "Micro",
+          "count": 4791,
+          "share": 0.39925
+        },
+        {
+          "group": "Small",
+          "count": 4812,
+          "share": 0.401
+        }
+      ],
+      "enquiry_type": [
+        {
+          "group": "Bulk quote",
+          "count": 3585,
+          "share": 0.29875
+        },
+        {
+          "group": "Partnership",
+          "count": 1194,
+          "share": 0.0995
+        },
+        {
+          "group": "Product info",
+          "count": 4856,
+          "share": 0.4046666666666667
+        },
+        {
+          "group": "Sample request",
+          "count": 2365,
+          "share": 0.19708333333333333
+        }
+      ],
+      "rfq_count": [
+        {
+          "group": "0",
+          "count": 4484,
+          "share": 0.37366666666666665
+        },
+        {
+          "group": "1",
+          "count": 3198,
+          "share": 0.2665
+        },
+        {
+          "group": "2",
+          "count": 2175,
+          "share": 0.18125
+        },
+        {
+          "group": "4",
+          "count": 1122,
+          "share": 0.0935
+        },
+        {
+          "group": "7",
+          "count": 1021,
+          "share": 0.08508333333333333
+        }
+      ],
+      "response_band": [
+        {
+          "group": "0–6 hours",
+          "count": 3222,
+          "share": 0.2685
+        },
+        {
+          "group": ">6–12 hours",
+          "count": 2729,
+          "share": 0.22741666666666666
+        },
+        {
+          "group": ">12–24 hours",
+          "count": 4631,
+          "share": 0.3859166666666667
+        },
+        {
+          "group": ">24 hours",
+          "count": 1418,
+          "share": 0.11816666666666667
+        }
+      ],
+      "visits_band": [
+        {
+          "group": "0–10 visits",
+          "count": 3919,
+          "share": 0.32658333333333334
+        },
+        {
+          "group": "11–20 visits",
+          "count": 4054,
+          "share": 0.3378333333333333
+        },
+        {
+          "group": "21+ visits",
+          "count": 4027,
+          "share": 0.33558333333333334
+        }
+      ]
+    },
+    "new": {
+      "industry": [
+        {
+          "group": "Agriculture",
+          "count": 509,
+          "share": 0.1018
+        },
+        {
+          "group": "Construction",
+          "count": 975,
+          "share": 0.195
+        },
+        {
+          "group": "Healthcare",
+          "count": 510,
+          "share": 0.102
+        },
+        {
+          "group": "Manufacturing",
+          "count": 1972,
+          "share": 0.3944
+        },
+        {
+          "group": "Retail",
+          "count": 1034,
+          "share": 0.2068
+        }
+      ],
+      "company_size": [
+        {
+          "group": "Medium",
+          "count": 1036,
+          "share": 0.2072
+        },
+        {
+          "group": "Micro",
+          "count": 1959,
+          "share": 0.3918
+        },
+        {
+          "group": "Small",
+          "count": 2005,
+          "share": 0.401
+        }
+      ],
+      "enquiry_type": [
+        {
+          "group": "Bulk quote",
+          "count": 1490,
+          "share": 0.298
+        },
+        {
+          "group": "Partnership",
+          "count": 505,
+          "share": 0.101
+        },
+        {
+          "group": "Product info",
+          "count": 2001,
+          "share": 0.4002
+        },
+        {
+          "group": "Sample request",
+          "count": 1004,
+          "share": 0.2008
+        }
+      ],
+      "rfq_count": [
+        {
+          "group": "0",
+          "count": 1825,
+          "share": 0.365
+        },
+        {
+          "group": "1",
+          "count": 1344,
+          "share": 0.2688
+        },
+        {
+          "group": "2",
+          "count": 912,
+          "share": 0.1824
+        },
+        {
+          "group": "4",
+          "count": 440,
+          "share": 0.088
+        },
+        {
+          "group": "7",
+          "count": 479,
+          "share": 0.0958
+        }
+      ],
+      "response_band": [
+        {
+          "group": "0–6 hours",
+          "count": 1405,
+          "share": 0.281
+        },
+        {
+          "group": ">6–12 hours",
+          "count": 1109,
+          "share": 0.2218
+        },
+        {
+          "group": ">12–24 hours",
+          "count": 1920,
+          "share": 0.384
+        },
+        {
+          "group": ">24 hours",
+          "count": 566,
+          "share": 0.1132
+        }
+      ],
+      "visits_band": [
+        {
+          "group": "0–10 visits",
+          "count": 1639,
+          "share": 0.3278
+        },
+        {
+          "group": "11–20 visits",
+          "count": 1696,
+          "share": 0.3392
+        },
+        {
+          "group": "21+ visits",
+          "count": 1665,
+          "share": 0.333
+        }
+      ]
+    }
+  },
+  "development_conversion": {
+    "industry": [
+      {
+        "group": "Agriculture",
+        "count": 807,
+        "share": 0.1013819095477387,
+        "converted": 335,
+        "conversion_rate": 0.41511771995043373
+      },
+      {
+        "group": "Construction",
+        "count": 1628,
+        "share": 0.20452261306532662,
+        "converted": 625,
+        "conversion_rate": 0.38390663390663393
+      },
+      {
+        "group": "Healthcare",
+        "count": 795,
+        "share": 0.09987437185929648,
+        "converted": 347,
+        "conversion_rate": 0.43647798742138366
+      },
+      {
+        "group": "Manufacturing",
+        "count": 3123,
+        "share": 0.39233668341708544,
+        "converted": 1253,
+        "conversion_rate": 0.40121677873839257
+      },
+      {
+        "group": "Retail",
+        "count": 1607,
+        "share": 0.20188442211055277,
+        "converted": 615,
+        "conversion_rate": 0.3827006845052894
+      }
+    ],
+    "company_size": [
+      {
+        "group": "Medium",
+        "count": 1570,
+        "share": 0.1972361809045226,
+        "converted": 830,
+        "conversion_rate": 0.5286624203821656
+      },
+      {
+        "group": "Micro",
+        "count": 3206,
+        "share": 0.40276381909547737,
+        "converted": 1165,
+        "conversion_rate": 0.36338116032439177
+      },
+      {
+        "group": "Small",
+        "count": 3184,
+        "share": 0.4,
+        "converted": 1180,
+        "conversion_rate": 0.3706030150753769
+      }
+    ],
+    "enquiry_type": [
+      {
+        "group": "Bulk quote",
+        "count": 2378,
+        "share": 0.29874371859296484,
+        "converted": 1256,
+        "conversion_rate": 0.528174936921783
+      },
+      {
+        "group": "Partnership",
+        "count": 793,
+        "share": 0.09962311557788944,
+        "converted": 257,
+        "conversion_rate": 0.3240857503152585
+      },
+      {
+        "group": "Product info",
+        "count": 3257,
+        "share": 0.4091708542713568,
+        "converted": 1149,
+        "conversion_rate": 0.3527786306416948
+      },
+      {
+        "group": "Sample request",
+        "count": 1532,
+        "share": 0.19246231155778895,
+        "converted": 513,
+        "conversion_rate": 0.3348563968668407
+      }
+    ],
+    "rfq_count": [
+      {
+        "group": "0",
+        "count": 3005,
+        "share": 0.37751256281407036,
+        "converted": 733,
+        "conversion_rate": 0.24392678868552412
+      },
+      {
+        "group": "1",
+        "count": 2083,
+        "share": 0.26168341708542714,
+        "converted": 701,
+        "conversion_rate": 0.33653384541526643
+      },
+      {
+        "group": "2",
+        "count": 1447,
+        "share": 0.18178391959798995,
+        "converted": 635,
+        "conversion_rate": 0.4388389771941949
+      },
+      {
+        "group": "4",
+        "count": 728,
+        "share": 0.0914572864321608,
+        "converted": 490,
+        "conversion_rate": 0.6730769230769231
+      },
+      {
+        "group": "7",
+        "count": 697,
+        "share": 0.08756281407035175,
+        "converted": 616,
+        "conversion_rate": 0.8837876614060258
+      }
+    ],
+    "response_band": [
+      {
+        "group": "0–6 hours",
+        "count": 2140,
+        "share": 0.26884422110552764,
+        "converted": 1080,
+        "conversion_rate": 0.5046728971962616
+      },
+      {
+        "group": ">6–12 hours",
+        "count": 1813,
+        "share": 0.22776381909547738,
+        "converted": 832,
+        "conversion_rate": 0.45890788747931605
+      },
+      {
+        "group": ">12–24 hours",
+        "count": 3077,
+        "share": 0.3865577889447236,
+        "converted": 1037,
+        "conversion_rate": 0.3370165745856354
+      },
+      {
+        "group": ">24 hours",
+        "count": 930,
+        "share": 0.11683417085427136,
+        "converted": 226,
+        "conversion_rate": 0.24301075268817204
+      }
+    ],
+    "visits_band": [
+      {
+        "group": "0–10 visits",
+        "count": 2618,
+        "share": 0.328894472361809,
+        "converted": 864,
+        "conversion_rate": 0.3300229182582124
+      },
+      {
+        "group": "11–20 visits",
+        "count": 2708,
+        "share": 0.3402010050251256,
+        "converted": 1086,
+        "conversion_rate": 0.4010339734121123
+      },
+      {
+        "group": "21+ visits",
+        "count": 2634,
+        "share": 0.3309045226130653,
+        "converted": 1225,
+        "conversion_rate": 0.4650721336370539
+      }
+    ]
+  },
+  "unseen_new_categories": {
+    "industry": [],
+    "company_size": [],
+    "enquiry_type": []
+  },
+  "observations": [
+    {
+      "title": "Response time",
+      "observation": "0–6 hours: 50.47% (1,080/2,140); >24 hours: 24.30% (226/930).",
+      "hypothesis": "Shorter observed response time may be associated with higher conversion odds; confirm timing and adjust for lead composition."
+    },
+    {
+      "title": "RFQ count",
+      "observation": "7: 88.38% (616/697); 0: 24.39% (733/3,005).",
+      "hypothesis": "More RFQs may signal purchase intent if they are recorded before scoring; check for outcome leakage."
+    },
+    {
+      "title": "Company size",
+      "observation": "Medium: 52.87% (830/1,570); Micro: 36.34% (1,165/3,206).",
+      "hypothesis": "Company size may add predictive signal after adjusting for enquiry type and engagement."
+    },
+    {
+      "title": "Enquiry type",
+      "observation": "Bulk quote: 52.82% (1,256/2,378); Product info: 35.28% (1,149/3,257).",
+      "hypothesis": "Bulk-quote enquiries may represent greater purchase intent; test the adjusted association."
+    },
+    {
+      "title": "Website visits",
+      "observation": "21+ visits: 46.51% (1,225/2,634); 0–10 visits: 33.00% (864/2,618).",
+      "hypothesis": "Website activity may signal engagement, provided visits are measured before the decision."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+scope,feature,group,count,share
+historical,industry,Agriculture,1221,0.10175
+historical,industry,Construction,2421,0.20175
+historical,industry,Healthcare,1170,0.0975
+historical,industry,Manufacturing,4775,0.39791666666666664
+historical,industry,Retail,2413,0.20108333333333334
+historical,company_size,Medium,2397,0.19975
+historical,company_size,Micro,4791,0.39925
+historical,company_size,Small,4812,0.401
+historical,enquiry_type,Bulk quote,3585,0.29875
+historical,enquiry_type,Partnership,1194,0.0995
+historical,enquiry_type,Product info,4856,0.4046666666666667
+historical,enquiry_type,Sample request,2365,0.19708333333333333
+historical,rfq_count,0,4484,0.37366666666666665
+historical,rfq_count,1,3198,0.2665
+historical,rfq_count,2,2175,0.18125
+historical,rfq_count,4,1122,0.0935
+historical,rfq_count,7,1021,0.08508333333333333
+historical,response_band,0–6 hours,3222,0.2685
+historical,response_band,>6–12 hours,2729,0.22741666666666666
+historical,response_band,>12–24 hours,4631,0.3859166666666667
+historical,response_band,>24 hours,1418,0.11816666666666667
+historical,visits_band,0–10 visits,3919,0.32658333333333334
+historical,visits_band,11–20 visits,4054,0.3378333333333333
+historical,visits_band,21+ visits,4027,0.33558333333333334
+new,industry,Agriculture,509,0.1018
+new,industry,Construction,975,0.195
+new,industry,Healthcare,510,0.102
+new,industry,Manufacturing,1972,0.3944
+new,industry,Retail,1034,0.2068
+new,company_size,Medium,1036,0.2072
+new,company_size,Micro,1959,0.3918
+new,company_size,Small,2005,0.401
+new,enquiry_type,Bulk quote,1490,0.298
+new,enquiry_type,Partnership,505,0.101
+new,enquiry_type,Product info,2001,0.4002
+new,enquiry_type,Sample request,1004,0.2008
+new,rfq_count,0,1825,0.365
+new,rfq_count,1,1344,0.2688
+new,rfq_count,2,912,0.1824
+new,rfq_count,4,440,0.088
+new,rfq_count,7,479,0.0958
+new,response_band,0–6 hours,1405,0.281
+new,response_band,>6–12 hours,1109,0.2218
+new,response_band,>12–24 hours,1920,0.384
+new,response_band,>24 hours,566,0.1132
+new,visits_band,0–10 visits,1639,0.3278
+new,visits_band,11–20 visits,1696,0.3392
+new,visits_band,21+ visits,1665,0.333

@@ -1,0 +1,15 @@
+test_boundaries (test_eda.AnalysisTests.test_boundaries) ... ok
+test_group_counts (test_eda.AnalysisTests.test_group_counts) ... ok
+test_reject_duplicate_and_invalid_values (test_eda.AnalysisTests.test_reject_duplicate_and_invalid_values) ... ok
+test_stats (test_eda.AnalysisTests.test_stats) ... ok
+test_type_inference (test_eda.AnalysisTests.test_type_inference) ... ok
+test_all_distributions_reconcile (test_eda.EvidenceTests.test_all_distributions_reconcile) ... ok
+test_development_conversions_reconcile (test_eda.EvidenceTests.test_development_conversions_reconcile) ... ok
+test_monthly_totals (test_eda.EvidenceTests.test_monthly_totals) ... ok
+test_observations_and_report (test_eda.EvidenceTests.test_observations_and_report) ... ok
+test_source_counts_and_quality (test_eda.EvidenceTests.test_source_counts_and_quality) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
