@@ -1,0 +1,79 @@
+{
+  "suites": [
+    {
+      "week": "week-01",
+      "status": "PASS",
+      "passed_tests": 6,
+      "returncode": 0
+    },
+    {
+      "week": "week-02",
+      "status": "PASS",
+      "passed_tests": 10,
+      "returncode": 0
+    },
+    {
+      "week": "week-03",
+      "status": "PASS",
+      "passed_tests": 11,
+      "returncode": 0
+    },
+    {
+      "week": "week-04",
+      "status": "PASS",
+      "passed_tests": 4,
+      "returncode": 0
+    },
+    {
+      "week": "week-05",
+      "status": "PASS",
+      "passed_tests": 4,
+      "returncode": 0
+    },
+    {
+      "week": "week-06",
+      "status": "PASS",
+      "passed_tests": 4,
+      "returncode": 0
+    },
+    {
+      "week": "week-07",
+      "status": "PASS",
+      "passed_tests": 5,
+      "returncode": 0
+    },
+    {
+      "week": "week-08",
+      "status": "PASS",
+      "passed_tests": 5,
+      "returncode": 0
+    },
+    {
+      "week": "week-09",
+      "status": "PASS",
+      "passed_tests": 4,
+      "returncode": 0
+    },
+    {
+      "week": "week-10",
+      "status": "PASS",
+      "passed_tests": 16,
+      "returncode": 0
+    },
+    {
+      "week": "week-11",
+      "status": "PASS",
+      "passed_tests": 15,
+      "returncode": 0
+    },
+    {
+      "week": "week-12",
+      "status": "PASS",
+      "passed_tests": 23,
+      "returncode": 0
+    }
+  ],
+  "total_passed": 107,
+  "isolated_snapshot": true,
+  "status": "PASS"
+}

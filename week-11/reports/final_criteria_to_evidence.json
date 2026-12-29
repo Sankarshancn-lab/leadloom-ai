@@ -1,0 +1,37 @@
+[
+  {
+    "id": "AUC",
+    "criterion": "Model AUC \u22650.72 on test set",
+    "evidence": "week-04/reports/model_metrics.json; week-10/reports/frozen_model_validation.json",
+    "status": "MET",
+    "result": "0.797205103 on 2,018 labelled test leads"
+  },
+  {
+    "id": "IMPORTANCE",
+    "criterion": "Feature importance documented",
+    "evidence": "week-05/reports/feature_importance.json; week-05/reports/coefficients.csv; week-05/reports/permutation_importance.csv",
+    "status": "MET",
+    "result": "12 encoded coefficients; 6 original features; validation-only permutation and CSVs verified"
+  },
+  {
+    "id": "CRM",
+    "criterion": "CRM CSV export generated for 5,000 new leads",
+    "evidence": "week-10/reports/frozen_model_validation.json; week-08/reports/narrative_metrics.json; artifacts/crm_lead_scores.csv (local-only, not in ZIP)",
+    "status": "MET",
+    "result": "5,000 unique IDs, exact frozen-model export and rankings reconciled"
+  },
+  {
+    "id": "NOTEBOOK",
+    "criterion": "Jupyter notebook with business narrative",
+    "evidence": "week-11/notebooks/week_11_consolidated.ipynb",
+    "status": "MET",
+    "result": "Consolidated business narrative; 7 real-kernel code cells, zero errors"
+  },
+  {
+    "id": "FPR",
+    "criterion": "False-positive rate <25% at score 60",
+    "evidence": "week-10/reports/frozen_model_validation.json; week-10/reports/week_10_evidence.html",
+    "status": "MET",
+    "result": "8.852459% at score 60; strict limit 25%"
+  }
+]

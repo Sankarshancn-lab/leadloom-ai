@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeadLoom AI | Week 11 integration review</title><style>
+*{box-sizing:border-box}body{background:#e9f1f4;color:#193049;font-family:system-ui,sans-serif;line-height:1.55;margin:0;padding:22px}
+main{max-width:1280px;margin:auto}header{background:#12324b;color:white;padding:28px 32px;border-radius:14px}
+header p{color:#c8e4e7;max-width:850px}h1{font-size:clamp(24px,4vw,36px);line-height:1.2;margin:6px 0}
+h2{font-size:21px;margin:0 0 12px}section{background:white;border:1px solid #d5e3ea;border-radius:12px;margin:16px 0;padding:20px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.kpi{background:white;border:1px solid #d5e3ea;border-radius:10px;padding:16px}.kpi span{display:block;color:#4c6277;font-size:13px}
+.kpi strong{font-size:27px;color:#12324b}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 9px;text-align:left;border-bottom:1px solid #d5e3ea;vertical-align:top;overflow-wrap:anywhere}
+th{color:#4c6277;background:#edf5f6}.met{color:#087e81}.local{color:#75552e;font-size:13px}a{color:#086d74}
+.scroll{overflow-x:auto}.callout{background:#eaf6f4;border-left:4px solid #087e81;padding:12px 14px;margin-top:12px}
+@media(max-width:760px){body{padding:8px}header,section{padding:16px}.kpis{grid-template-columns:repeat(2,1fr)}table{min-width:660px}}
+</style></head><body><main><header><small>LeadLoom AI · Week 11</small>
+<h1>Integration and client acceptance review</h1><p>IndiaMART B2B client context · synthetic data only.
+Five technical criteria verified; genuine human review and portal submission are separate outstanding actions.</p></header>
+<div class="kpis"><div class="kpi"><span>Technical criteria</span><strong>5/5</strong></div>
+<div class="kpi"><span>Test ROC-AUC</span><strong>0.7972</strong></div>
+<div class="kpi"><span>FPR at score 60</span><strong>8.85%</strong></div>
+<div class="kpi"><span>M3 regression tests</span><strong>77</strong></div></div>
+<section><h2>Criteria-to-evidence table</h2><div class="scroll"><table><thead><tr>
+<th>Criterion</th><th>Verified result</th><th>Evidence</th><th>Status</th>
+</tr></thead><tbody><tr><td>Model AUC ≥0.72 on test set</td><td>0.797205103 on 2,018 labelled test leads</td><td><a href="../../week-04/reports/model_metrics.json">week-04/reports/model_metrics.json</a><br><a href="../../week-10/reports/frozen_model_validation.json">week-10/reports/frozen_model_validation.json</a></td><td><strong class="met">MET</strong></td></tr><tr><td>Feature importance documented</td><td>12 encoded coefficients; 6 original features; validation-only permutation and CSVs verified</td><td><a href="../../week-05/reports/feature_importance.json">week-05/reports/feature_importance.json</a><br><a href="../../week-05/reports/coefficients.csv">week-05/reports/coefficients.csv</a><br><a href="../../week-05/reports/permutation_importance.csv">week-05/reports/permutation_importance.csv</a></td><td><strong class="met">MET</strong></td></tr><tr><td>CRM CSV export generated for 5,000 new leads</td><td>5,000 unique IDs, exact frozen-model export and rankings reconciled<p class="local">CRM export is local-only; not included in this archive.</p></td><td><a href="../../week-10/reports/frozen_model_validation.json">week-10/reports/frozen_model_validation.json</a><br><a href="../../week-08/reports/narrative_metrics.json">week-08/reports/narrative_metrics.json</a></td><td><strong class="met">MET</strong></td></tr><tr><td>Jupyter notebook with business narrative</td><td>Consolidated business narrative; 7 real-kernel code cells, zero errors</td><td><a href="../notebooks/week_11_consolidated.ipynb">week-11/notebooks/week_11_consolidated.ipynb</a></td><td><strong class="met">MET</strong></td></tr><tr><td>False-positive rate &lt;25% at score 60</td><td>8.852459% at score 60; strict limit 25%</td><td><a href="../../week-10/reports/frozen_model_validation.json">week-10/reports/frozen_model_validation.json</a><br><a href="../../week-10/reports/week_10_evidence.html">week-10/reports/week_10_evidence.html</a></td><td><strong class="met">MET</strong></td></tr></tbody></table></div></section>
+<section><h2>Three prioritized gaps and next actions</h2><div class="scroll"><table><thead>
+<tr><th>Gap</th><th>Status</th><th>Action taken</th><th>Remaining action</th></tr></thead>
+<tbody><tr><td>1. Consolidated, reproducible project narrative</td><td>CLOSED</td><td>Integrated all five criteria in an actual-kernel notebook and review table.</td><td>Use the consolidated notebook as the single project review entry point.</td></tr><tr><td>2. Authentic peer/mentor feedback and browser filter walkthrough</td><td>PARTLY CLOSED</td><td>Prepared a client-perspective review form, request and expected filter results.</td><td>Obtain real reviewer responses; test the browser filters and retain genuine evidence. No feedback invented.</td></tr><tr><td>3. Prediction-time feature availability and operational validation</td><td>PARTLY CLOSED</td><td>Documented synthetic-data limitation and the fixed-cutoff trade-off: 450 historical missed conversions.</td><td>Confirm event-time definitions and run a labelled, capacity-aware pilot before deployment; commercial outcomes unknown.</td></tr></tbody></table></div>
+<div class="callout">Technical acceptance is established for the provided synthetic datasets.
+Live business impact is unknown; no real-world deployment or reviewer approval is claimed.</div></section>
+<section><h2>Review materials</h2><ul>
+<li><a href="../docs/mentor_review_form.md">week-11/docs/mentor_review_form.md</a></li>
+<li><a href="../docs/browser_filter_checks.md">week-11/docs/browser_filter_checks.md</a></li>
+<li><a href="../docs/operational_readiness.md">week-11/docs/operational_readiness.md</a></li>
+<li><a href="../docs/business_narrative.md">week-11/docs/business_narrative.md</a></li>
+<li><a href="../../week-09/reports/dashboard_v1.html">week-09/reports/dashboard_v1.html</a></li>
+</ul></section></main></body></html>

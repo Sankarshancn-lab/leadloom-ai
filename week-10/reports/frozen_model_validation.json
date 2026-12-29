@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "methodology": {
+    "dataset": "synthetic historical leads, held-out test cohort",
+    "score_definition": "100 times probability of conversion",
+    "threshold_rule": "probability >= 0.60 (score >= 60)",
+    "fpr_formula": "FP / (FP + TN)",
+    "no_retraining": true,
+    "no_test_threshold_tuning": true,
+    "protected_inputs_unchanged": true,
+    "historical_raw_sql_reconciled": true,
+    "cohort_ids_disjoint": true,
+    "cohort_dates_chronological": true,
+    "model_parameters_verified": true,
+    "week04_test_and_validation_metrics_reconciled": true,
+    "data_dictionary_path": "data/raw/p207_data_dictionary.md"
+  },
+  "source_sha256": {
+    "data/raw/p207_leads.csv": "ca97523f35c6bfe279d8a89b7d1e39eadb52f8a1b34eab924c7c5601f8973b44",
+    "data/raw/p207_new_leads_to_score.csv": "43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef",
+    "data/raw/p207_data_dictionary.md": "f47060de90677af1f9ec0b25c8039c9befedd461a1954bf1a6601aafbf6b1ea8",
+    "data/processed/leadloom.sqlite": "2b069c72476a8b90f43058038d03988dc525a92f47eb777d98066f5c2753958c",
+    "artifacts/leadloom_logistic.joblib": "e5d07d0abed08cff7041f2d2947852694fd065eb3fc96ce77be3e1f306b9e779",
+    "artifacts/crm_lead_scores.csv": "447ba9e4f60bb79a467f744732ab86348b247d6446b8c64c761a2e6c544e099b",
+    "week-04/reports/model_metrics.json": "7f5ca3bdbb46ed652fd36283576e524e058beea4cf1fa9b2901aca9c49b8beeb"
+  },
+  "cohort_counts": {
+    "training": 7960,
+    "validation": 2022,
+    "test": 2018
+  },
+  "historical_test": {
+    "records": 2018,
+    "converted": 798,
+    "roc_auc": 0.7972051029212375,
+    "average_precision": 0.7347592514198995,
+    "brier_score": 0.1761267499998853,
+    "threshold": 0.6,
+    "score_threshold": 60,
+    "accuracy": 0.7234886025768087,
+    "precision": 0.7631578947368421,
+    "recall": 0.43609022556390975,
+    "fpr": 0.08852459016393442,
+    "specificity": 0.9114754098360656,
+    "fnr": 0.5639097744360902,
+    "tn": 1112,
+    "fp": 108,
+    "fn": 450,
+    "tp": 348,
+    "actual_negative": 1220,
+    "predicted_positive": 456,
+    "fpr_limit": 0.25,
+    "fpr_margin_percentage_points": 16.147540983606557,
+    "fpr_acceptance": true
+  },
+  "historical_validation": {
+    "records": 2022,
+    "converted": 800,
+    "roc_auc": 0.8063788870703764,
+    "average_precision": 0.7600822374691502,
+    "brier_score": 0.17117911932706836,
+    "threshold": 0.6,
+    "score_threshold": 60,
+    "accuracy": 0.73837784371909,
+    "precision": 0.812933025404157,
+    "recall": 0.44,
+    "fpr": 0.0662847790507365,
+    "specificity": 0.9337152209492635,
+    "fnr": 0.56,
+    "tn": 1141,
+    "fp": 81,
+    "fn": 448,
+    "tp": 352,
+    "actual_negative": 1222,
+    "predicted_positive": 433,
+    "fpr_limit": 0.25,
+    "fpr_margin_percentage_points": 18.371522094926352,
+    "fpr_acceptance": true
+  },
+  "new_leads_predicted_only": {
+    "records": 5000,
+    "unique_ids": 5000,
+    "priority_counts": {
+      "High": 1111,
+      "Medium": 1034,
+      "Low": 2855
+    },
+    "score_min": 1.956070664664,
+    "score_max": 98.94888430882,
+    "score_mean": 40.81292644633901,
+    "score_distribution": [
+      {
+        "label": "0\u201310",
+        "count": 277
+      },
+      {
+        "label": "10\u201320",
+        "count": 930
+      },
+      {
+        "label": "20\u201330",
+        "count": 906
+      },
+      {
+        "label": "30\u201340",
+        "count": 742
+      },
+      {
+        "label": "40\u201350",
+        "count": 577
+      },
+      {
+        "label": "50\u201360",
+        "count": 457
+      },
+      {
+        "label": "60\u201370",
+        "count": 313
+      },
+      {
+        "label": "70\u201380",
+        "count": 244
+      },
+      {
+        "label": "80\u201390",
+        "count": 274
+      },
+      {
+        "label": "90\u2013100",
+        "count": 280
+      }
+    ],
+    "export_sha256": "447ba9e4f60bb79a467f744732ab86348b247d6446b8c64c761a2e6c544e099b",
+    "export_reconciled_to_frozen_model": true,
+    "classification_metrics_applicable": false
+  },
+  "acceptance": {
+    "test_auc_at_least_0_72": true,
+    "test_fpr_below_0_25_at_score_60": true
+  },
+  "limitations": [
+    "Data are synthetic; no real IndiaMART operational outcomes are established.",
+    "New leads have no known conversion outcomes; classification quality is not measurable.",
+    "Engagement feature timing must be verified before operational use."
+  ]
+}

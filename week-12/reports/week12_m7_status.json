@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "official_technical_criteria": "5/5",
+  "regression_python_suites": 12,
+  "regression_python_tests_passed": 107,
+  "javascript_tests_passed": 4,
+  "fresh_browser_checks": 60,
+  "browser_console_errors": 0,
+  "notebook_rerun": {
+    "executed": true,
+    "code_cells": 7,
+    "error_outputs": 0
+  },
+  "final_dashboard_reproduced": true,
+  "m6_artifacts_verified": true,
+  "prior_week10_archive_verified": true,
+  "prior_week11_archive_verified": true,
+  "original_evidence_unchanged": true,
+  "submission": {
+    "path": "submissions/LeadLoom_AI_Week_12.zip",
+    "zip_sha256": "e91c99592fe1c88ab3f216128651422182f4e1cc586147c9a73b3f387ecf82ea",
+    "bytes": 731615,
+    "entries": 53,
+    "sha256": "e91c99592fe1c88ab3f216128651422182f4e1cc586147c9a73b3f387ecf82ea",
+    "verified": true,
+    "row_level_crm_included": false,
+    "strict_limit_bytes": 10000000,
+    "html_links_checked": 23,
+    "criterion_evidence_refs_checked": 11,
+    "file_allowlist_checked": true
+  },
+  "authorized_crm_package": {
+    "status": "NOT CREATED; explicit recipient authorization not asserted",
+    "crm_export_local_path": "artifacts/crm_lead_scores.csv"
+  },
+  "human_review": "PENDING genuine peer/mentor feedback",
+  "presentation_rehearsal": "PENDING actual session",
+  "presentation_native_powerpoint_open": "PENDING local user check",
+  "reflection": "DRAFT; personalize before submission",
+  "public_dashboard_publication": "PENDING if required; local HTML ready",
+  "portal_submission": "PENDING external upload",
+  "git": "Not staged, committed or pushed by M7"
+}

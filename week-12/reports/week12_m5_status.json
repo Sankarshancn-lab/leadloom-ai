@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "dashboard": "week-12/dashboard/index.html",
+  "dashboard_sha256": "86d907f52bedb51a5ca31bf495016ee1b2a1b523799df0daec9572de0c28ed80",
+  "aggregate_payload_sha256": "805fb607bddfc38ad3348bdbcab6033445452eb4e07cf43152ec4d4150c6204f",
+  "python_tests_passed": 8,
+  "javascript_tests_passed": 4,
+  "browser": {
+    "status": "PASS",
+    "browser": "msedge.exe",
+    "filter_combinations_checked": 60,
+    "fixed_historical_metrics": true,
+    "drilldown_and_reset": true,
+    "aggregate_csv_download": true,
+    "roc_canvas_drawn": true,
+    "desktop_no_horizontal_overflow": true,
+    "mobile_no_horizontal_overflow": true,
+    "console_errors": 0,
+    "screenshots": [
+      "dashboard_desktop.png",
+      "dashboard_mobile.png"
+    ]
+  },
+  "original_evidence_unchanged": true,
+  "official_technical_criteria": "5/5",
+  "external_publication": "Local self-contained HTML only",
+  "human_review": "Pending genuine feedback; no reviewer approval asserted"
+}

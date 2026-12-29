@@ -1,0 +1,6 @@
+id,criterion,result,status,evidence
+AUC,Model AUC ≥0.72 on test set,"0.797205103 on 2,018 labelled test leads",MET,week-04/reports/model_metrics.json; week-10/reports/frozen_model_validation.json
+IMPORTANCE,Feature importance documented,12 encoded coefficients; 6 original features; validation-only permutation and CSVs verified,MET,week-05/reports/feature_importance.json; week-05/reports/coefficients.csv; week-05/reports/permutation_importance.csv
+CRM,"CRM CSV export generated for 5,000 new leads","5,000 unique IDs, exact frozen-model export and rankings reconciled",MET,"week-10/reports/frozen_model_validation.json; week-08/reports/narrative_metrics.json; artifacts/crm_lead_scores.csv (local-only, not in ZIP)"
+NOTEBOOK,Jupyter notebook with business narrative,"Consolidated business narrative; 7 real-kernel code cells, zero errors",MET,week-11/notebooks/week_11_consolidated.ipynb
+FPR,False-positive rate <25% at score 60,8.852459% at score 60; strict limit 25%,MET,week-10/reports/frozen_model_validation.json; week-10/reports/week_10_evidence.html

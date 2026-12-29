@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "week-12/docs/LeadLoom_AI_Strategic_Brief.pdf": "3eaefa2a592e007d4438d597af43155158d3a51a790976b485a01f8cf1e476e1",
+    "week-12/presentations/LeadLoom_AI_Client_Presentation.pptx": "99186b81d70c5d67d5f6d76f983601c3a5c0a0958ca2e67981e929f6986296bc",
+    "week-12/docs/project_reflection.md": "b489a4f2041144b1df03631d0be1324120cf419201f7fa87c7f0360f83fc519e",
+    "week-12/docs/rehearsal_plan.md": "84bab9b2dd5a4f3644aa5c52c6602d233d70fe7d88ee6ba4e097e556dd5488d5",
+    "week-12/scripts/run_week12_m6.py": "a4e839ad6b3d99b0b3c25e01e6c588936303735415d585519b3679d739f762cd",
+    "week-12/tests/test_m6_deliverables.py": "558ea1ea6e0ee350e8234112c94bd8a3f1e1fb022b241050851e4cacb097c2d4"
+  },
+  "authoring_validation": {
+    "brief_pages": 2,
+    "presentation_slides": 9,
+    "visual_render_inspected": true,
+    "package_integrity": "PASS",
+    "layout_validation": "PASS",
+    "native_chart_validation": "PASS",
+    "first_party_import": "PASS"
+  },
+  "model_and_dashboard_evidence": "Frozen M5 payload and dashboard hashes; no row-level source data embedded"
+}

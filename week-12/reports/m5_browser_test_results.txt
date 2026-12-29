@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "browser": "msedge.exe",
+  "filter_combinations_checked": 60,
+  "fixed_historical_metrics": true,
+  "drilldown_and_reset": true,
+  "aggregate_csv_download": true,
+  "roc_canvas_drawn": true,
+  "desktop_no_horizontal_overflow": true,
+  "mobile_no_horizontal_overflow": true,
+  "console_errors": 0,
+  "screenshots": [
+    "dashboard_desktop.png",
+    "dashboard_mobile.png"
+  ]
+}

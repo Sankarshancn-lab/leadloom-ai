@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "runtime": {
+    "python": "3.11.9",
+    "node": "v24.20.0",
+    "python_packages": {
+      "numpy": "2.3.5",
+      "scikit-learn": "1.8.0",
+      "joblib": "1.5.3",
+      "nbformat": "5.11.1",
+      "nbclient": "0.11.0",
+      "ipykernel": "7.4.0",
+      "pytest": "9.2.0"
+    },
+    "pip_check": "PASS"
+  },
+  "prior_week10_archive_verified": true,
+  "prior_week11_archive_verified": true,
+  "m6": {
+    "pages": 2,
+    "slides": 9,
+    "verified": true,
+    "artifact_hashes": {
+      "week-12/docs/LeadLoom_AI_Strategic_Brief.pdf": "3eaefa2a592e007d4438d597af43155158d3a51a790976b485a01f8cf1e476e1",
+      "week-12/presentations/LeadLoom_AI_Client_Presentation.pptx": "99186b81d70c5d67d5f6d76f983601c3a5c0a0958ca2e67981e929f6986296bc",
+      "week-12/docs/project_reflection.md": "b489a4f2041144b1df03631d0be1324120cf419201f7fa87c7f0360f83fc519e",
+      "week-12/docs/rehearsal_plan.md": "84bab9b2dd5a4f3644aa5c52c6602d233d70fe7d88ee6ba4e097e556dd5488d5",
+      "week-12/scripts/run_week12_m6.py": "a4e839ad6b3d99b0b3c25e01e6c588936303735415d585519b3679d739f762cd",
+      "week-12/tests/test_m6_deliverables.py": "558ea1ea6e0ee350e8234112c94bd8a3f1e1fb022b241050851e4cacb097c2d4"
+    }
+  },
+  "consolidated_notebook_rerun": {
+    "executed": true,
+    "code_cells": 7,
+    "error_outputs": 0,
+    "python_version": "3.11.9",
+    "original_sha256": "8437644f6e53683a836f836556a9a8f6537a7e1059f1a5b4089444317da4a1b6",
+    "source_cells_reconciled": true,
+    "original_unchanged": true
+  },
+  "dashboard_reproduced": {
+    "regenerated_match": true,
+    "sha256": "86d907f52bedb51a5ca31bf495016ee1b2a1b523799df0daec9572de0c28ed80",
+    "aggregate_only": true
+  },
+  "regression_python_suites": 12,
+  "regression_python_tests_passed": 107,
+  "javascript_tests_passed": 4,
+  "fresh_browser_filter_combinations_checked": 60,
+  "browser_console_errors": 0,
+  "original_evidence_unchanged": true,
+  "official_technical_criteria": {
+    "met": 5,
+    "total": 5,
+    "historical_test_auc": 0.7972051029212375,
+    "historical_test_fpr": 0.08852459016393442,
+    "inclusive_score_threshold": 60
+  },
+  "crm_local_verification": {
+    "records": 5000,
+    "unique_ids": 5000,
+    "sha256": "447ba9e4f60bb79a467f744732ab86348b247d6446b8c64c761a2e6c544e099b",
+    "path": "artifacts/crm_lead_scores.csv",
+    "new_leads_have_observed_outcomes": false
+  },
+  "limitations": {
+    "synthetic_data": true,
+    "external_publication": "Local HTML only",
+    "peer_mentor_review": "PENDING actual feedback",
+    "presentation_rehearsal": "PENDING actual session",
+    "native_powerpoint_open": "PENDING local user check",
+    "reflection": "DRAFT; personalize before submitting",
+    "feature_timing_and_live_outcomes": "UNVERIFIED",
+    "portal_submission": "PENDING external upload"
+  }
+}

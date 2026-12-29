@@ -1,0 +1,7 @@
+criterion,result,status,evidence_relative_to_week_10
+FPR <25% at score 60,8.852459%,MET,reports/frozen_model_validation.json; reports/week_10_evidence.html
+Cleaned data and analysis,Raw SQL and disjoint cohorts reconciled,MET,reports/frozen_model_validation.json; notebooks/week_10_analysis.ipynb
+Working evidence and question-labelled visuals,Report plus executed notebook,MET,reports/week_10_evidence.html; notebooks/week_10_analysis.ipynb
+New reference scoring data,5000 unlabelled leads independently reconciled,MET,reports/frozen_model_validation.json
+Short written insights note,"Findings, trade-off, actions, limitations",MET,docs/insights_note.md
+Portal submission,Not performed by this script,PENDING,Submit generated ZIP manually

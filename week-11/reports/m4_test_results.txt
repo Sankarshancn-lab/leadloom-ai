@@ -1,0 +1,20 @@
+test_bad_score_is_rejected (test_integration.IntegrationTests.test_bad_score_is_rejected) ... ok
+test_criterion_states_are_explicit (test_integration.IntegrationTests.test_criterion_states_are_explicit) ... ok
+test_feature_csv_reconciliation (test_integration.IntegrationTests.test_feature_csv_reconciliation) ... ok
+test_group_reconciliation (test_integration.IntegrationTests.test_group_reconciliation) ... ok
+test_mismatch_is_rejected (test_integration.IntegrationTests.test_mismatch_is_rejected) ... ok
+test_missing_required_evidence_is_rejected (test_integration.IntegrationTests.test_missing_required_evidence_is_rejected) ... ok
+test_nested_comparison_tolerates_roundoff (test_integration.IntegrationTests.test_nested_comparison_tolerates_roundoff) ... ok
+test_score_bin_edges (test_integration.IntegrationTests.test_score_bin_edges) ... ok
+test_browser_checklist_preserves_pending_status (test_review.ReviewTests.test_browser_checklist_preserves_pending_status) ... ok
+test_business_narrative_contains_limitations (test_review.ReviewTests.test_business_narrative_contains_limitations) ... ok
+test_final_table_requires_real_notebook (test_review.ReviewTests.test_final_table_requires_real_notebook) ... ok
+test_gap_status_is_not_fabricated (test_review.ReviewTests.test_gap_status_is_not_fabricated) ... ok
+test_private_boundary (test_review.ReviewTests.test_private_boundary) ... ok
+test_review_html_links_and_no_unresolved_tokens (test_review.ReviewTests.test_review_html_links_and_no_unresolved_tokens) ... ok
+test_verified_archive (test_review.ReviewTests.test_verified_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.073s
+
+OK

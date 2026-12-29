@@ -1,0 +1,29 @@
+[
+  {
+    "priority": 1,
+    "gap": "Consolidated, reproducible project narrative",
+    "status": "CLOSED",
+    "action_taken": "Integrated all five criteria in an actual-kernel notebook and review table.",
+    "evidence": "week-11/notebooks/week_11_consolidated.ipynb; week-11/reports/final_criteria_to_evidence.csv",
+    "remaining_action": "Use the consolidated notebook as the single project review entry point.",
+    "owner": "Analyst"
+  },
+  {
+    "priority": 2,
+    "gap": "Authentic peer/mentor feedback and browser filter walkthrough",
+    "status": "PARTLY CLOSED",
+    "action_taken": "Prepared a client-perspective review form, request and expected filter results.",
+    "evidence": "week-11/docs/mentor_review_form.md; week-11/docs/browser_filter_checks.md",
+    "remaining_action": "Obtain real reviewer responses; test the browser filters and retain genuine evidence. No feedback invented.",
+    "owner": "Analyst, peer and mentor"
+  },
+  {
+    "priority": 3,
+    "gap": "Prediction-time feature availability and operational validation",
+    "status": "PARTLY CLOSED",
+    "action_taken": "Documented synthetic-data limitation and the fixed-cutoff trade-off: 450 historical missed conversions.",
+    "evidence": "week-11/docs/operational_readiness.md; week-10/reports/week_10_evidence.html",
+    "remaining_action": "Confirm event-time definitions and run a labelled, capacity-aware pilot before deployment; commercial outcomes unknown.",
+    "owner": "Client process owner and analyst"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "aggregate_only": true,
+  "files": [
+    {
+      "path": "week-10/README.md",
+      "bytes": 1180,
+      "sha256": "b39cd6123195b7f4a6f0ea1722257429bf8e7f956c87bec3d232c246b4f9aa8a"
+    },
+    {
+      "path": "week-10/docs/m2_reproduction.md",
+      "bytes": 1968,
+      "sha256": "0706f358fdf84a7bb536c59d3412969b3243a6f9290fda869370c74948d71520"
+    },
+    {
+      "path": "week-10/docs/insights_note.md",
+      "bytes": 2143,
+      "sha256": "d8adf491cce1908282a05b11fc0dbffcfde582477ba2eafc1f96f62cff694c3d"
+    },
+    {
+      "path": "week-10/notebooks/week_10_analysis.ipynb",
+      "bytes": 28411,
+      "sha256": "1902bf020c26133467a0f9fc9260460ebbcdd461a834bded25b1b1a701805080"
+    },
+    {
+      "path": "week-10/reports/frozen_model_validation.json",
+      "bytes": 4551,
+      "sha256": "539ddce3cff7e722499096ffea2637fa18eb9fa4cdff9bd989c14a9b778370dd"
+    },
+    {
+      "path": "week-10/reports/week_10_evidence.html",
+      "bytes": 14391,
+      "sha256": "f6c5656e87d391fc20b695b04ec8322d1c426de8d0af9d036b61c00796cebd22"
+    },
+    {
+      "path": "week-10/reports/acceptance_checklist.csv",
+      "bytes": 754,
+      "sha256": "87d3413d43c2b680c8943f059a9d04ce244f0e2ca90e35ffafda7c48d7feffef"
+    },
+    {
+      "path": "week-10/reports/test_results.txt",
+      "bytes": 1922,
+      "sha256": "cf2d3a0b2d35e93f1a9f13aaff8a3fb4ab93fcd9a84be2f47c90fb66fc13de23"
+    },
+    {
+      "path": "week-10/scripts/run_week10_m1.py",
+      "bytes": 1810,
+      "sha256": "bc3b79643a1dc40070fb6c1ca3996e5f75e0d2ae5499a862984e1c7860d68285"
+    },
+    {
+      "path": "week-10/scripts/run_week10_m2.py",
+      "bytes": 4854,
+      "sha256": "496d9b95dc30651711baf0055f12dcc1c23930b69ecc53481200687ad248ad2a"
+    },
+    {
+      "path": "week-10/src/leadloom_fpr/__init__.py",
+      "bytes": 74,
+      "sha256": "ccf3f291c307af9e50e2a4c1b77f8cb62c7a78bc742dea6ba64d4a2eabb40bf1"
+    },
+    {
+      "path": "week-10/src/leadloom_fpr/audit.py",
+      "bytes": 9611,
+      "sha256": "9eceb6167703be566f763e260f14a90a216d8a301805dbfd5989b5bf51c4436c"
+    },
+    {
+      "path": "week-10/src/leadloom_fpr/metrics.py",
+      "bytes": 3798,
+      "sha256": "19334ea86b79aef145ea3f101d4c6085b37def817b4769094f00ef8754ed5797"
+    },
+    {
+      "path": "week-10/src/leadloom_fpr/reporting.py",
+      "bytes": 21107,
+      "sha256": "dc54b9f9f0e7e83772fe5fbb72b1125937802a60a8922880bbc108a19acc08ea"
+    },
+    {
+      "path": "week-10/src/leadloom_fpr/notebook.py",
+      "bytes": 7729,
+      "sha256": "c2653aa5b3ece63ba96d8fca333f3b54e8edefb265c7f2eacc439a4aa2a81b92"
+    },
+    {
+      "path": "week-10/src/leadloom_fpr/submission.py",
+      "bytes": 3472,
+      "sha256": "6460b6d9e666a39dd5742f68715555f5ee3b0f4907d66bd8656ee1d7dda78049"
+    },
+    {
+      "path": "week-10/tests/test_fpr_metrics.py",
+      "bytes": 2522,
+      "sha256": "5ffcbde950e86e33ed1f0c7e6e5213571f48a702dc521de454041e14aef96853"
+    },
+    {
+      "path": "week-10/tests/test_week10_reporting.py",
+      "bytes": 5355,
+      "sha256": "24720dfe5d9b7b4833bbe0e3dc82d7706587497baab9cee3ae8648634007d7b1"
+    }
+  ]
+}

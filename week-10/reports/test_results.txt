@@ -1,0 +1,21 @@
+test_inclusive_score_60 (test_fpr_metrics.FprMetricsTests.test_inclusive_score_60) ... ok
+test_independent_confusion_and_denominators (test_fpr_metrics.FprMetricsTests.test_independent_confusion_and_denominators) ... ok
+test_invalid_fpr (test_fpr_metrics.FprMetricsTests.test_invalid_fpr) ... ok
+test_invalid_probabilities (test_fpr_metrics.FprMetricsTests.test_invalid_probabilities) ... ok
+test_missing_negative_or_positive_class (test_fpr_metrics.FprMetricsTests.test_missing_negative_or_positive_class) ... ok
+test_no_predicted_positives (test_fpr_metrics.FprMetricsTests.test_no_predicted_positives) ... ok
+test_reference_discrepancy (test_fpr_metrics.FprMetricsTests.test_reference_discrepancy) ... ok
+test_strict_acceptance (test_fpr_metrics.FprMetricsTests.test_strict_acceptance) ... ok
+test_bad_fpr_or_limit_is_rejected (test_week10_reporting.ReportingTests.test_bad_fpr_or_limit_is_rejected) ... ok
+test_failed_evidence_is_not_published (test_week10_reporting.ReportingTests.test_failed_evidence_is_not_published) ... ok
+test_histogram_and_priority_totals (test_week10_reporting.ReportingTests.test_histogram_and_priority_totals) ... ok
+test_new_cohort_cannot_claim_classification_quality (test_week10_reporting.ReportingTests.test_new_cohort_cannot_claim_classification_quality) ... ok
+test_report_labels_reconciled_values_and_limitations (test_week10_reporting.ReportingTests.test_report_labels_reconciled_values_and_limitations) ... ok
+test_valid_aggregate_contract (test_week10_reporting.ReportingTests.test_valid_aggregate_contract) ... ok
+test_manifest_crc_and_allowlist (test_week10_reporting.SubmissionTests.test_manifest_crc_and_allowlist) ... ok
+test_missing_submission_file_blocks_package (test_week10_reporting.SubmissionTests.test_missing_submission_file_blocks_package) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.092s
+
+OK

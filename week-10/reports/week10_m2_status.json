@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "historical_test_fpr": 0.08852459016393442,
+  "score_threshold": 60,
+  "strict_target_met": true,
+  "all_week10_unit_tests_passed": true,
+  "notebook": {
+    "executed": true,
+    "code_cells": 5,
+    "python_version": "3.11.9",
+    "error_outputs": 0
+  },
+  "submission": {
+    "path": "submissions/LeadLoom_AI_Week_10.zip",
+    "bytes": 44090,
+    "strict_limit_bytes": 10000000,
+    "entries": 19,
+    "zip_sha256": "918fef2508a0c8b52557766dc177de6a6d3d28d335b41d4205bf1ca6ee805d68",
+    "verified": true
+  },
+  "analytical_deliverables_complete": true,
+  "portal_submission": "PENDING external upload",
+  "external_peer_review": "Not resolved by Week 10"
+}

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeadLoom AI | B2B sales intelligence</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<div class="app" id="ll-ready" data-ready="false">
+<aside class="sidebar">
+  <a class="brand" href="#overview"><span class="brandmark" aria-hidden="true">LL</span><span>LeadLoom <b>AI</b><small>Sales intelligence</small></span></a>
+  <nav aria-label="Dashboard navigation">
+    <a href="#overview">Executive overview</a>
+    <a href="#scoring">Lead prioritization</a>
+    <a href="#assurance">Model assurance</a>
+    <a href="#drivers">Predictive drivers</a>
+    <a href="#actions">Recommended actions</a>
+  </nav>
+  <div class="side-bottom"><span class="source-tag">Synthetic project data</span><p>IndiaMART B2B client context</p></div>
+</aside>
+<main>
+<header class="page-header" id="overview">
+  <div><p class="eyebrow">IndiaMART B2B · Executive dashboard</p><h1>Sales prioritization and model assurance</h1>
+  <p class="intro">A verified lead-scoring workflow. Historical outcomes and unlabelled new-lead predictions are shown separately.</p></div>
+  <div class="acceptance"><strong id="criteria-count">—</strong><span>technical criteria met</span><small>Human review pending</small></div>
+</header>
+<section class="overview-grid" aria-label="Executive key performance indicators">
+  <article class="metric"><span class="metric-label">Historical leads</span><strong id="historical-leads">—</strong><small id="historical-conversion">—</small><div class="accent"></div></article>
+  <article class="metric"><span class="metric-label">New lead batch</span><strong id="overall-leads">—</strong><small>Unlabelled, model-scored</small><div class="accent blue"></div></article>
+  <article class="metric"><span class="metric-label">Held-out ROC-AUC</span><strong id="test-auc">—</strong><small>Acceptance ≥ 0.72</small><div class="accent"></div></article>
+  <article class="metric"><span class="metric-label">FPR at score 60</span><strong id="historical-fpr">—</strong><small id="fpr-margin">—</small><div class="accent amber"></div></article>
+</section>
+
+<section id="scoring" class="section">
+  <div class="section-heading"><div><h2>Lead prioritization workspace</h2><p>Filter the new scoring batch. Historical evaluation metrics do not change with these filters.</p></div></div>
+  <div class="filter-panel">
+    <label>Segment by<select id="dimension-select" aria-label="Segment by"></select></label>
+    <label>Segment<select id="segment-select" aria-label="Segment"></select></label>
+    <label>Priority<select id="priority-select" aria-label="Priority"><option value="All">All priorities</option><option>High</option><option>Medium</option><option>Low</option></select></label>
+    <button id="reset-filters" type="button" class="button secondary">Reset</button>
+    <button id="export-view" type="button" class="button primary">Export view CSV</button>
+  </div>
+  <p class="selection-line" id="selection-label" aria-live="polite"></p>
+  <div class="overview-grid filtered">
+    <article class="metric"><span class="metric-label">Leads in selection</span><strong id="selected-leads">—</strong><small id="selected-share">—</small></article>
+    <article class="metric"><span class="metric-label">High priority in selection</span><strong id="selected-high">—</strong><small id="selected-high-share">—</small></article>
+    <article class="metric"><span class="metric-label">Mean score (0–100)</span><strong id="selected-mean">—</strong><small>Predicted score, not outcome</small></article>
+    <article class="metric"><span class="metric-label">Nurture queue in selection</span><strong id="selected-nurture">—</strong><small>Medium and low priority</small></article>
+  </div>
+  <div class="grid-2">
+    <article class="card"><h3>How is the selected queue distributed?</h3><p class="caption">Count and share by predicted priority.</p>
+      <div class="donut-layout"><div id="queue-donut" class="donut" role="img" aria-label="Priority composition"><div class="donut-center"><strong id="donut-count">—</strong><span>leads</span></div></div><ul class="legend" id="priority-legend"></ul></div>
+      <p class="note">High ≥60 · Medium 40–&lt;60 · Low &lt;40. Score 40 is an operational proposal.</p>
+    </article>
+    <article class="card"><h3>Where do the selected scores concentrate?</h3><p class="caption">10-point score bins; score 100 belongs in the final bin.</p>
+      <div class="histogram" id="histogram" aria-label="Selected lead score distribution"></div>
+      <div class="threshold-legend"><span class="swatch low"></span> Low <span class="swatch medium"></span> Medium <span class="swatch high"></span> High (≥60)</div>
+    </article>
+  </div>
+  <article class="card comparison"><div class="card-heading"><div><h3 id="segment-title">Segment comparison</h3><p class="caption">Full new-lead batch across the selected dimension; changing the priority filter does not change this benchmark.</p></div><span class="caption">Select a segment to drill down</span></div>
+    <div class="table-scroll"><table><thead><tr><th id="segment-column">Segment</th><th>Leads</th><th>Mean score</th><th>High priority</th><th>High share</th></tr></thead><tbody id="segment-table"></tbody></table></div>
+  </article>
+</section>
+
+<section id="assurance" class="section">
+  <div class="section-heading"><div><h2>Model assurance</h2><p>Fixed evaluation on the labelled historical test cohort. Threshold 60 is inclusive.</p></div><span class="fixed-label">Unfiltered historical metrics</span></div>
+  <div class="grid-2">
+    <article class="card"><h3>False-positive rate vs acceptance limit</h3><p class="caption" id="fpr-test-label"></p>
+      <div class="fpr-scale"><div class="scale-track"><div id="fpr-fill" class="fpr-fill"></div><span class="fpr-target" title="Strict acceptance boundary: 25%"></span></div><div class="scale-labels"><span>0%</span><span class="target-label">25% limit</span><span>100%</span></div></div>
+      <p class="note" id="fpr-explanation"></p>
+      <div class="small-metrics"><div><span>Validation FPR</span><strong id="validation-fpr">—</strong></div><div><span>Specificity</span><strong id="specificity">—</strong></div></div>
+    </article>
+    <article class="card"><h3>Historical classification decisions</h3><p class="caption">Rows: actual outcome. Columns: predicted priority decision.</p>
+      <table class="matrix" aria-label="Held-out test confusion matrix"><thead><tr><th>Actual</th><th>Score &lt;60</th><th>Score ≥60</th></tr></thead><tbody>
+      <tr><th>Not converted</th><td class="correct"><strong id="tn">—</strong><span>True negative</span></td><td class="error"><strong id="fp">—</strong><span>False positive</span></td></tr>
+      <tr><th>Converted</th><td class="error"><strong id="fn">—</strong><span>False negative</span></td><td class="correct"><strong id="tp">—</strong><span>True positive</span></td></tr>
+      </tbody></table><p class="caption" id="matrix-total"></p>
+    </article>
+    <article class="card"><h3>Does the model distinguish conversions?</h3><p class="caption">ROC curve on the original labelled test cohort; diagonal is chance ranking.</p>
+      <canvas id="roc-canvas" role="img" aria-label="Receiver operating characteristic curve for the historical test model">ROC evidence is summarized below.</canvas><div class="roc-legend"><span><i class="legend-line"></i> Frozen model</span><span><i class="legend-dot"></i> Score 60</span><span><i class="legend-line chance"></i> Chance</span></div>
+      <p class="caption" id="roc-summary"></p>
+    </article>
+    <article class="card"><h3>What is the cost of the fixed cutoff?</h3><p class="caption">Rates use their proper historical denominators.</p>
+      <div id="tradeoff-bars"></div><div class="note amber-note" id="tradeoff-note"></div>
+    </article>
+  </div>
+</section>
+
+<section id="drivers" class="section">
+  <div class="section-heading"><div><h2>Predictive drivers and data quality</h2><p>Validation-only feature importance; association is not causation.</p></div></div>
+  <div class="grid-2 drivers-grid">
+    <article class="card"><h3>Which inputs contribute most to ranking?</h3><p class="caption">Mean ROC-AUC decrease after shuffling each original feature; 10 repeats.</p>
+      <div id="importance-bars" class="importance"></div><p class="caption">Zero is the midpoint; signed values and standard deviations are shown directly.</p>
+    </article>
+    <article class="card"><h3>Scoring data checks</h3><p class="caption">Reconciled against the verified historical training contract.</p>
+      <dl class="quality-list"><div><dt>Distinct new leads</dt><dd id="quality-rows">—</dd></div><div><dt>Duplicate IDs</dt><dd id="quality-duplicates">—</dd></div>
+      <div><dt>Missing values</dt><dd id="quality-missing">—</dd></div><div><dt>Unseen category levels</dt><dd id="quality-unseen">—</dd></div><div><dt>M3 regression tests passed</dt><dd id="regression-tests">—</dd></div><div><dt>Consolidated notebook code cells</dt><dd id="notebook-cells">—</dd></div></dl>
+      <p class="note">Confirm RFQ count, website visits and response time are known at the scoring decision. Synthetic results do not establish live validity.</p>
+    </article>
+  </div>
+</section>
+<section id="actions" class="section">
+  <div class="section-heading"><div><h2>Recommended operational actions</h2><p>Priorities proposed from verified evidence; actual benefits must be measured.</p></div></div>
+  <div class="recommendations">
+    <article class="card action"><strong class="action-label">1 · Pilot</strong><h3>Prioritize the high-score queue</h3><p id="action-pilot"></p><small>Measure actual labelled conversions, workload and response times.</small></article>
+    <article class="card action"><strong class="action-label">2 · Nurture</strong><h3>Keep lower scores in follow-up</h3><p id="action-nurture"></p><small>Test the follow-up policy, without selecting a threshold on the held-out test set.</small></article>
+    <article class="card action"><strong class="action-label">3 · Validate</strong><h3>Confirm feature timing and monitor</h3><p>Collect decision-time feature snapshots and later outcome labels before operational use.</p><small>Monitor FPR, recall, calibration and drift; real impact remains unmeasured.</small></article>
+  </div>
+  <article class="card acceptance-card"><h3>Acceptance criteria and review status</h3><div class="table-scroll"><table><thead><tr><th>Criterion</th><th>Status</th></tr></thead><tbody id="criteria-table"></tbody></table></div>
+    <p class="note">Peer and mentor review, presentation rehearsal, portal submission and live deployment validation are separate requirements. No reviewer approval or commercial uplift is claimed.</p></article>
+</section>
+<footer>LeadLoom AI · Verified Week 11 integration and frozen Week 4 model · Synthetic datasets · Aggregate-only dashboard. New leads have no observed conversion labels.</footer>
+</main>
+</div>
+<script id="dashboard-data" type="application/json">@@DATA@@</script>
+<script>@@CORE@@</script><script>@@UI@@</script>
+</body></html>

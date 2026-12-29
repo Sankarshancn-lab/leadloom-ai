@@ -1,0 +1,8 @@
+
+# Preserve verified LeadLoom deliverable bytes
+week-10/** -text
+week-11/** -text
+week-12/** -text
+week-12/docs/*.pdf binary
+week-12/presentations/*.pptx binary
+week-12/reports/*.png binary

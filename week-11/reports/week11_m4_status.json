@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "official_technical_criteria_met": 5,
+  "official_technical_criteria_total": 5,
+  "m4_unit_tests_passed": 15,
+  "prior_m3_regression_tests_passed": 77,
+  "consolidated_notebook": {
+    "executed": true,
+    "code_cells": 7,
+    "error_outputs": 0,
+    "python_version": "3.11.9"
+  },
+  "top_three_gaps": [
+    {
+      "priority": 1,
+      "status": "CLOSED",
+      "gap": "Consolidated, reproducible project narrative"
+    },
+    {
+      "priority": 2,
+      "status": "PARTLY CLOSED",
+      "gap": "Authentic peer/mentor feedback and browser filter walkthrough"
+    },
+    {
+      "priority": 3,
+      "status": "PARTLY CLOSED",
+      "gap": "Prediction-time feature availability and operational validation"
+    }
+  ],
+  "prior_evidence_unchanged": true,
+  "submission": {
+    "path": "submissions/LeadLoom_AI_Week_11.zip",
+    "verified": true,
+    "bytes": 79695,
+    "entries": 40,
+    "zip_sha256": "a778fa6c55aabe53b5565212fbc164dfe00f23a3eb29c2da33ffbb64b301c795",
+    "row_level_data_excluded": true,
+    "strict_limit_bytes": 10000000
+  },
+  "week09_peer_review": "PENDING unless genuine feedback separately provided",
+  "week11_mentor_review": "PENDING actual review",
+  "manual_browser_filter_review": "PENDING manual interaction evidence",
+  "live_feature_timing_and_outcomes": "UNVERIFIED; requires operational data",
+  "portal_submission": "PENDING external upload"
+}

@@ -1,0 +1,11 @@
+test_consistent_evidence (test_m6_deliverables.M6Tests.test_consistent_evidence) ... ok
+test_incomplete_criteria (test_m6_deliverables.M6Tests.test_incomplete_criteria) ... ok
+test_incorrect_denominator_rejected (test_m6_deliverables.M6Tests.test_incorrect_denominator_rejected) ... ok
+test_invalid_pdf_rejected (test_m6_deliverables.M6Tests.test_invalid_pdf_rejected) ... ok
+test_queue_changed (test_m6_deliverables.M6Tests.test_queue_changed) ... ok
+test_threshold_or_fpr_changed (test_m6_deliverables.M6Tests.test_threshold_or_fpr_changed) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+OK

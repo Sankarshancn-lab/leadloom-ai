@@ -1,0 +1,173 @@
+{
+  "inputs": [
+    {
+      "path": "data/raw/p207_leads.csv",
+      "bytes": 744682,
+      "sha256": "ca97523f35c6bfe279d8a89b7d1e39eadb52f8a1b34eab924c7c5601f8973b44",
+      "access": "LOCAL_ONLY"
+    },
+    {
+      "path": "data/raw/p207_new_leads_to_score.csv",
+      "bytes": 244193,
+      "sha256": "43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef",
+      "access": "LOCAL_ONLY"
+    },
+    {
+      "path": "data/processed/leadloom.sqlite",
+      "bytes": 1646592,
+      "sha256": "2b069c72476a8b90f43058038d03988dc525a92f47eb777d98066f5c2753958c",
+      "access": "LOCAL_ONLY"
+    },
+    {
+      "path": "artifacts/leadloom_logistic.joblib",
+      "bytes": 3569,
+      "sha256": "e5d07d0abed08cff7041f2d2947852694fd065eb3fc96ce77be3e1f306b9e779",
+      "access": "LOCAL_ONLY"
+    },
+    {
+      "path": "artifacts/crm_lead_scores.csv",
+      "bytes": 457070,
+      "sha256": "447ba9e4f60bb79a467f744732ab86348b247d6446b8c64c761a2e6c544e099b",
+      "access": "LOCAL_ONLY"
+    },
+    {
+      "path": "data/raw/p207_data_dictionary.md",
+      "bytes": 1189,
+      "sha256": "f47060de90677af1f9ec0b25c8039c9befedd461a1954bf1a6601aafbf6b1ea8",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-04/reports/model_metrics.json",
+      "bytes": 2479,
+      "sha256": "7f5ca3bdbb46ed652fd36283576e524e058beea4cf1fa9b2901aca9c49b8beeb",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-04/reports/roc_curve.csv",
+      "bytes": 42516,
+      "sha256": "f86a751d5b841543bbbce92f3597ce4be0aaf66093e00bfc7a53bfb302760dc6",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-05/reports/feature_importance.json",
+      "bytes": 5136,
+      "sha256": "28a170afeb35e6d2dae466d8179a03a082f709b11f77f0041351331c0e0eb3c7",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-05/reports/coefficients.csv",
+      "bytes": 1000,
+      "sha256": "95d9d85abf582f3c95f924d77488fad89b6057553c6f111fa0416ab87f4f2dac",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-05/reports/permutation_importance.csv",
+      "bytes": 403,
+      "sha256": "e3b082e81954fa37803fb1b3494688665bad68f7e3a326763205893f27945e73",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-06/reports/deep_dive.json",
+      "bytes": 4825,
+      "sha256": "bf2830f0edf89665e1f0d7c2c71777e81ecc56e95c0e51a286196227f6ff0ac9",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-06/reports/acceptance_checklist.csv",
+      "bytes": 340,
+      "sha256": "cca2442ae95522865bb6633c520c1f4348f501ac8dd2ce97c31ffc2fe3ecfbfe",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-07/reports/crm_export_evidence.json",
+      "bytes": 2021,
+      "sha256": "b8c873c26444701df5707d4a5e5971e48244ccd9d5378ce536d6df6ded423dc1",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-08/reports/narrative_metrics.json",
+      "bytes": 13571,
+      "sha256": "1a4f4a8cc904fd3e391afbbdccd405a811427759c71795693613c2a928ed4e52",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-08/notebooks/week_08_analysis.ipynb",
+      "bytes": 10134,
+      "sha256": "bf4518465dd53e02b384ce3fb00d0c6dfec2c1d834deb1939cfb54f384de0b61",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-09/reports/dashboard_v1.html",
+      "bytes": 14089,
+      "sha256": "3a816913f16eb3d8e1a3695848a7b16d09055b1e129cbc68a91fda6e0485c5d6",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-09/templates/dashboard.html",
+      "bytes": 8658,
+      "sha256": "3e39564d2fa25b5cd78cbf8caa4b5092df07b4e244d7170f09dcc54bc6f94834",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-09/reports/week09_status.json",
+      "bytes": 1666,
+      "sha256": "e033bcdebfbd699133cd426036f6fd01f3fd43f9fa2bbc2be509957735dd4ba7",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-09/notebooks/week_09_analysis.ipynb",
+      "bytes": 11326,
+      "sha256": "2ee010bec7f18a2f2fb88d0980f5b444f040c6cedda2dafe622f5bef9726288b",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-09/docs/peer_review_form.md",
+      "bytes": 1353,
+      "sha256": "2c9b376a0c9e5e09f7e097b34719407552f8c1a42ddeb040f21217aed97353f8",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-10/reports/frozen_model_validation.json",
+      "bytes": 4551,
+      "sha256": "539ddce3cff7e722499096ffea2637fa18eb9fa4cdff9bd989c14a9b778370dd",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-10/reports/week_10_evidence.html",
+      "bytes": 14391,
+      "sha256": "f6c5656e87d391fc20b695b04ec8322d1c426de8d0af9d036b61c00796cebd22",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-10/notebooks/week_10_analysis.ipynb",
+      "bytes": 28411,
+      "sha256": "1902bf020c26133467a0f9fc9260460ebbcdd461a834bded25b1b1a701805080",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-10/docs/insights_note.md",
+      "bytes": 2143,
+      "sha256": "d8adf491cce1908282a05b11fc0dbffcfde582477ba2eafc1f96f62cff694c3d",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-10/reports/week10_m2_status.json",
+      "bytes": 709,
+      "sha256": "c3335b8f8e58169a9f3b3d79643eb0e79e9c0f01c7ed83f499e5ebbe0e5041f4",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "week-10/reports/submission_manifest.json",
+      "bytes": 3191,
+      "sha256": "7c769336c0e6b7099edfac37afec58c52c91ad1b2857fcede0e0ea8d59167af9",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    },
+    {
+      "path": "submissions/LeadLoom_AI_Week_10.zip",
+      "bytes": 44090,
+      "sha256": "918fef2508a0c8b52557766dc177de6a6d3d28d335b41d4205bf1ca6ee805d68",
+      "access": "EXISTING_EVIDENCE_REVIEW_BEFORE_SHARING"
+    }
+  ],
+  "row_level_artifacts_local_only": true
+}

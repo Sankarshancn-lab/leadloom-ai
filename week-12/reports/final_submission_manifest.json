@@ -1,0 +1,266 @@
+{
+  "scope": "AGGREGATE-ONLY REVIEW",
+  "row_level_crm_included": false,
+  "files": [
+    {
+      "path": "week-04/reports/model_metrics.json",
+      "bytes": 2479,
+      "sha256": "7f5ca3bdbb46ed652fd36283576e524e058beea4cf1fa9b2901aca9c49b8beeb"
+    },
+    {
+      "path": "week-04/reports/roc_curve.csv",
+      "bytes": 42516,
+      "sha256": "f86a751d5b841543bbbce92f3597ce4be0aaf66093e00bfc7a53bfb302760dc6"
+    },
+    {
+      "path": "week-05/reports/coefficients.csv",
+      "bytes": 1000,
+      "sha256": "95d9d85abf582f3c95f924d77488fad89b6057553c6f111fa0416ab87f4f2dac"
+    },
+    {
+      "path": "week-05/reports/feature_importance.json",
+      "bytes": 5136,
+      "sha256": "28a170afeb35e6d2dae466d8179a03a082f709b11f77f0041351331c0e0eb3c7"
+    },
+    {
+      "path": "week-05/reports/permutation_importance.csv",
+      "bytes": 403,
+      "sha256": "e3b082e81954fa37803fb1b3494688665bad68f7e3a326763205893f27945e73"
+    },
+    {
+      "path": "week-07/reports/crm_export_evidence.json",
+      "bytes": 2021,
+      "sha256": "b8c873c26444701df5707d4a5e5971e48244ccd9d5378ce536d6df6ded423dc1"
+    },
+    {
+      "path": "week-08/reports/narrative_metrics.json",
+      "bytes": 13571,
+      "sha256": "1a4f4a8cc904fd3e391afbbdccd405a811427759c71795693613c2a928ed4e52"
+    },
+    {
+      "path": "week-09/docs/peer_review_form.md",
+      "bytes": 1353,
+      "sha256": "2c9b376a0c9e5e09f7e097b34719407552f8c1a42ddeb040f21217aed97353f8"
+    },
+    {
+      "path": "week-10/reports/frozen_model_validation.json",
+      "bytes": 4551,
+      "sha256": "539ddce3cff7e722499096ffea2637fa18eb9fa4cdff9bd989c14a9b778370dd"
+    },
+    {
+      "path": "week-10/reports/week_10_evidence.html",
+      "bytes": 14391,
+      "sha256": "f6c5656e87d391fc20b695b04ec8322d1c426de8d0af9d036b61c00796cebd22"
+    },
+    {
+      "path": "week-11/docs/mentor_review_form.md",
+      "bytes": 1453,
+      "sha256": "6ddbce7aebe20c3884f7e42a6a94142f73c03c568e35a4a1f58369093fa07cbd"
+    },
+    {
+      "path": "week-11/docs/operational_readiness.md",
+      "bytes": 2011,
+      "sha256": "1f3a4ea66906824130702a24f82aa29f6989a538cf2a8c1f986dfa82affabf6d"
+    },
+    {
+      "path": "week-11/notebooks/week_11_consolidated.ipynb",
+      "bytes": 32798,
+      "sha256": "8437644f6e53683a836f836556a9a8f6537a7e1059f1a5b4089444317da4a1b6"
+    },
+    {
+      "path": "week-11/reports/final_criteria_to_evidence.csv",
+      "bytes": 1074,
+      "sha256": "fef2ceb6058ba39d7b1b7370d2ae49722f400998f168ad9d8a9991a203497351"
+    },
+    {
+      "path": "week-11/reports/final_criteria_to_evidence.json",
+      "bytes": 1529,
+      "sha256": "fb26e12fcd15b509a6670e1de1b29bdcd7998ece39ded029f304982b7f029709"
+    },
+    {
+      "path": "week-11/reports/week11_m3_status.json",
+      "bytes": 643,
+      "sha256": "27592938c527a8d91e5d44dd8c07bd08b3d5bd9b41a523bbe4017f340993b78f"
+    },
+    {
+      "path": "week-11/reports/week11_m4_status.json",
+      "bytes": 1451,
+      "sha256": "9a60afe896cd7cf4a704f7a9c766ce3b2582bd297b0cfa62a9be8ea62752a1b7"
+    },
+    {
+      "path": "week-12/START_HERE.html",
+      "bytes": 3964,
+      "sha256": "cb9d8d1dc079073f2253053270af5d89ce41cb02bc897c458b89da34b8cf547b"
+    },
+    {
+      "path": "week-12/assets/dashboard.css",
+      "bytes": 14086,
+      "sha256": "4efdc0694a1b8a3592e6795494b8f99262d394301fb9e996c003753dac14ba96"
+    },
+    {
+      "path": "week-12/assets/dashboard_core.js",
+      "bytes": 2965,
+      "sha256": "be2c92419122b1694d8d234768704ac268380f0a0a32d2122e3507e3f9c60c6c"
+    },
+    {
+      "path": "week-12/assets/dashboard_ui.js",
+      "bytes": 11933,
+      "sha256": "a68e806ce09e55c229bbe14d3929b6a9b09c9fc55a9fe8d490fa3315d7f6632d"
+    },
+    {
+      "path": "week-12/dashboard/index.html",
+      "bytes": 80020,
+      "sha256": "86d907f52bedb51a5ca31bf495016ee1b2a1b523799df0daec9572de0c28ed80"
+    },
+    {
+      "path": "week-12/docs/LeadLoom_AI_Strategic_Brief.pdf",
+      "bytes": 5885,
+      "sha256": "3eaefa2a592e007d4438d597af43155158d3a51a790976b485a01f8cf1e476e1"
+    },
+    {
+      "path": "week-12/docs/final_reproduction.md",
+      "bytes": 3632,
+      "sha256": "fee8ea77b13024a338a603a72192cc1e4daf09772a6e4e9591ee8bff1f6826eb"
+    },
+    {
+      "path": "week-12/docs/project_reflection.md",
+      "bytes": 2487,
+      "sha256": "b489a4f2041144b1df03631d0be1324120cf419201f7fa87c7f0360f83fc519e"
+    },
+    {
+      "path": "week-12/docs/rehearsal_plan.md",
+      "bytes": 1338,
+      "sha256": "84bab9b2dd5a4f3644aa5c52c6602d233d70fe7d88ee6ba4e097e556dd5488d5"
+    },
+    {
+      "path": "week-12/presentations/LeadLoom_AI_Client_Presentation.pptx",
+      "bytes": 441695,
+      "sha256": "99186b81d70c5d67d5f6d76f983601c3a5c0a0958ca2e67981e929f6986296bc"
+    },
+    {
+      "path": "week-12/reports/dashboard_data.json",
+      "bytes": 88034,
+      "sha256": "805fb607bddfc38ad3348bdbcab6033445452eb4e07cf43152ec4d4150c6204f"
+    },
+    {
+      "path": "week-12/reports/m6_artifact_manifest.json",
+      "bytes": 1083,
+      "sha256": "624fa05d0ee3769d09626dd0fc305c7e637fce4f56f95627284cd1185cbbd35b"
+    },
+    {
+      "path": "week-12/reports/m7_browser_checks.json",
+      "bytes": 454,
+      "sha256": "f2fabe7ea66b3f4c2c27f496e0b58030fa3f0a46a754e340dde662480f4d534b"
+    },
+    {
+      "path": "week-12/reports/m7_dashboard_desktop.png",
+      "bytes": 117337,
+      "sha256": "8e75c0f3ae44b47da5535f080be18f5fe6632651150a7995ebb5d044fc0ad992"
+    },
+    {
+      "path": "week-12/reports/m7_dashboard_mobile.png",
+      "bytes": 56130,
+      "sha256": "260f27f03c30511fc1a6feef669934158bbdf86202222b8c72a2a93cfe60b6b1"
+    },
+    {
+      "path": "week-12/reports/m7_javascript_test_results.txt",
+      "bytes": 318,
+      "sha256": "8e88046fe5a0cecee8f97af0b53d7f65613c364c864e43970aa93f522cfb5fcb"
+    },
+    {
+      "path": "week-12/reports/m7_regression_results.json",
+      "bytes": 1485,
+      "sha256": "ef0f335e0fddd18c1b23e22466227b6f38773123a3a171800671d349d474d925"
+    },
+    {
+      "path": "week-12/reports/m7_regression_test_results.txt",
+      "bytes": 1539,
+      "sha256": "e9df152335d5c379f019344aef72619f441ad0917fd844870c2f3314d7e143f1"
+    },
+    {
+      "path": "week-12/reports/m7_reproducibility.json",
+      "bytes": 2878,
+      "sha256": "299fae7dfaab1f09c9f402b8b2fc79d058b74339fb0d21eba1bae0344ff7446d"
+    },
+    {
+      "path": "week-12/reports/week12_m5_status.json",
+      "bytes": 1008,
+      "sha256": "11f5c437b16b9b0bf07eddaf1fcaeb2ebc75fcbf0e6fb6bc3b42022e4f0ec04e"
+    },
+    {
+      "path": "week-12/reports/week12_m6_status.json",
+      "bytes": 1302,
+      "sha256": "a00fda1163ef9b32e5902604180331b34470e8725568b954ccd913cf74891ca7"
+    },
+    {
+      "path": "week-12/scripts/browser_check.cjs",
+      "bytes": 10260,
+      "sha256": "386cb307190d6416150f9f30b90d294e52995a20d442e08a362706f12908f112"
+    },
+    {
+      "path": "week-12/scripts/run_week12_m5.py",
+      "bytes": 4671,
+      "sha256": "dbcb5d44e2b2597386865f9d6f5e2c8ca903453b6f3040550c55d05fc577cf1e"
+    },
+    {
+      "path": "week-12/scripts/run_week12_m6.py",
+      "bytes": 7477,
+      "sha256": "a4e839ad6b3d99b0b3c25e01e6c588936303735415d585519b3679d739f762cd"
+    },
+    {
+      "path": "week-12/scripts/run_week12_m7.py",
+      "bytes": 10628,
+      "sha256": "d17c2ec343cb1d0a5189567d23a102001b1793675e384d31e1a7f4e03f262342"
+    },
+    {
+      "path": "week-12/src/leadloom_final/__init__.py",
+      "bytes": 41,
+      "sha256": "e013dc27cc91410992d3603bb89ad23ee6f1b8d9e9608dba4b902ce03f62dcbe"
+    },
+    {
+      "path": "week-12/src/leadloom_final/data.py",
+      "bytes": 8397,
+      "sha256": "fcfb160b1aac370d1af1c1d83009c4a6a861c5620dcc67e871fb92922bf5f35d"
+    },
+    {
+      "path": "week-12/src/leadloom_final/final_checks.py",
+      "bytes": 11217,
+      "sha256": "05ecb13da941417ca4db134a20ac48d1ab8fd38ca2a192b33f271925e9051bdb"
+    },
+    {
+      "path": "week-12/src/leadloom_final/handoff.py",
+      "bytes": 15910,
+      "sha256": "a22ef2da33a25e077f77c6b06a1df5a2a89516712fdb267bab27ea6a2853b6c4"
+    },
+    {
+      "path": "week-12/src/leadloom_final/render.py",
+      "bytes": 1640,
+      "sha256": "99f8dd5e2a5aadb9095a768ccdf036b86d883300c6b549780389288369c3b3a4"
+    },
+    {
+      "path": "week-12/templates/dashboard.html",
+      "bytes": 11220,
+      "sha256": "96e9ffea1382eeb5355343a3df6ac2c5d8a5362d7dec67967a02accd57bef2f1"
+    },
+    {
+      "path": "week-12/tests/test_dashboard_core.cjs",
+      "bytes": 1662,
+      "sha256": "1373efd77bd0afc4037d11bcfffcb62cc6d1c0c72d8cc6de763cefc751a1eefe"
+    },
+    {
+      "path": "week-12/tests/test_final_dashboard.py",
+      "bytes": 3305,
+      "sha256": "de881be81598eed4d56858926cd5015d7409e71cdc995c3a39c9ce8ac4b6f2cc"
+    },
+    {
+      "path": "week-12/tests/test_final_handoff.py",
+      "bytes": 4303,
+      "sha256": "0664d482366f0699ec622a723b34c97b2f88fe8be6e1b8ceb839f52d364bbe24"
+    },
+    {
+      "path": "week-12/tests/test_m6_deliverables.py",
+      "bytes": 2536,
+      "sha256": "558ea1ea6e0ee350e8234112c94bd8a3f1e1fb022b241050851e4cacb097c2d4"
+    }
+  ]
+}

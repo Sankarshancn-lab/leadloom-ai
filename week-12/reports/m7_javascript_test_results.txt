@@ -1,0 +1,12 @@
+✔ all segment and priority filters reconcile (0.7656ms)
+✔ unknown filter rejected (0.2532ms)
+✔ malformed totals rejected (0.1144ms)
+✔ comparison and export are aggregate-only (0.3639ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 62.7229

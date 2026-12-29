@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "strategic_brief_pages": 2,
+  "presentation_slides": 9,
+  "speaker_notes": 9,
+  "editable_priority_chart": true,
+  "m6_unit_tests_passed": 6,
+  "m5_snapshot_unchanged": true,
+  "official_technical_criteria": "5/5",
+  "artifact_sha256": {
+    "week-12/docs/LeadLoom_AI_Strategic_Brief.pdf": "3eaefa2a592e007d4438d597af43155158d3a51a790976b485a01f8cf1e476e1",
+    "week-12/presentations/LeadLoom_AI_Client_Presentation.pptx": "99186b81d70c5d67d5f6d76f983601c3a5c0a0958ca2e67981e929f6986296bc",
+    "week-12/docs/project_reflection.md": "b489a4f2041144b1df03631d0be1324120cf419201f7fa87c7f0360f83fc519e",
+    "week-12/docs/rehearsal_plan.md": "84bab9b2dd5a4f3644aa5c52c6602d233d70fe7d88ee6ba4e097e556dd5488d5",
+    "week-12/scripts/run_week12_m6.py": "a4e839ad6b3d99b0b3c25e01e6c588936303735415d585519b3679d739f762cd",
+    "week-12/tests/test_m6_deliverables.py": "558ea1ea6e0ee350e8234112c94bd8a3f1e1fb022b241050851e4cacb097c2d4"
+  },
+  "presentation_cloud_layout_check": "PASS",
+  "presentation_native_powerpoint_open": "PENDING local user check",
+  "reflection": "DRAFT; personalize before submission",
+  "human_review": "PENDING genuine feedback",
+  "presentation_rehearsal": "PENDING actual session",
+  "portal_submission": "PENDING external upload"
+}

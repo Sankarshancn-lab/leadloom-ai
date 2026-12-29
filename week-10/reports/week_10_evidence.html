@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LeadLoom AI | Week 10 evidence</title><style>body{margin:0;padding:16px;background:#e8f0f3}@media(max-width:600px){body{padding:0}}</style></head><body>
+<style>
+.ll10{--ink:#172c40;--muted:#4c6277;--line:#d7e2eb;--teal:#087e81;
+--cyan:#d9f2f1;--navy:#12324b;--amber:#be641b;--paper:#fff;
+font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+font-size:16px;color:var(--ink);line-height:1.55;max-width:1180px;margin:auto}
+.ll10 *{box-sizing:border-box}.ll10 h1,.ll10 h2,.ll10 h3,.ll10 p{margin:0}
+.ll10 .hero{padding:34px 36px;background:var(--navy);color:white;border-radius:18px 18px 0 0}
+.ll10 .hero p{color:#c6e0e4;margin-top:12px;max-width:820px}
+.ll10 .hero h1{font-size:clamp(24px,4vw,38px);line-height:1.22}
+.ll10 .eyebrow{font-size:13px;letter-spacing:.07em;font-weight:700;color:#a0e9e3;text-transform:uppercase}
+.ll10 .body{background:#f1f6f8;padding:24px;border-radius:0 0 18px 18px}
+.ll10 .badge{display:inline-block;color:#106565;background:#d6f4ec;border:1px solid #8fd8c5;
+border-radius:8px;padding:5px 10px;font-weight:700;font-size:14px;margin-bottom:12px}
+.ll10 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.ll10 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ll10 .card{border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:20px;min-width:0}
+.ll10 .kpi .value{font-variant-numeric:tabular-nums;font-size:clamp(23px,3vw,33px);font-weight:800;color:var(--navy)}
+.ll10 .label{color:var(--muted);font-weight:600;font-size:13px}
+.ll10 .sub{color:var(--muted);font-size:14px;margin-top:7px;line-height:1.5}
+.ll10 h2{font-size:20px;line-height:1.3;margin-bottom:8px;color:var(--navy)}
+.ll10 h3{font-size:16px;color:var(--navy)}.ll10 .full{grid-column:1/-1}
+.ll10 .barrow{display:grid;grid-template-columns:minmax(100px,1fr) minmax(70px,2fr) 70px;
+gap:10px;align-items:center;margin:13px 0}
+.ll10 .barrow .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.ll10 .track{position:relative;height:16px;border-radius:5px;background:#e9eff3;overflow:visible}
+.ll10 .fill{display:block;height:100%;border-radius:5px;background:var(--teal)}
+.ll10 .fill.orange{background:#b75e19}.ll10 .fill.navy{background:#244f72}
+.ll10 .target{position:absolute;top:-5px;bottom:-5px;width:3px;left:25%;background:#a24522;z-index:1}
+.ll10 .axis{display:flex;justify-content:space-between;padding:2px;font-size:12px;color:var(--muted)}
+.ll10 .matrix{width:100%;border-collapse:separate;border-spacing:6px;table-layout:fixed;margin:12px 0 8px}
+.ll10 .matrix td,.ll10 .matrix th{padding:10px;text-align:center;font-size:13px;overflow-wrap:anywhere}
+.ll10 .matrix th{font-weight:600;color:var(--muted)}.ll10 .matrix td{border-radius:8px;border:1px solid var(--line)}
+.ll10 .matrix strong{display:block;font-size:24px;font-variant-numeric:tabular-nums;color:var(--navy)}
+.ll10 .matrix .good{background:#e0f3ef}.ll10 .matrix .warn{background:#fff0db}
+.ll10 .stack{height:32px;display:flex;border-radius:8px;overflow:hidden;margin:15px 0}
+.ll10 .seg{min-width:0;height:100%;border-right:1px solid white}
+.ll10 .seg.high,.ll10 .swatch.high{background:#087e81}.ll10 .seg.medium,.ll10 .swatch.medium{background:#d28c37}
+.ll10 .seg.low,.ll10 .swatch.low{background:#52738d}
+.ll10 .legend{list-style:none;padding:0;margin:12px 0}
+.ll10 .legend li{display:grid;grid-template-columns:14px 1fr auto;gap:8px;align-items:center;margin:8px 0}
+.ll10 .swatch{height:12px;width:12px;border-radius:3px}
+.ll10 .hist{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin-top:15px;
+align-items:end}
+.ll10 .bin{min-width:0;text-align:center}.ll10 .binbar{height:125px;display:flex;align-items:flex-end;
+background:#edf2f5;border-radius:4px;overflow:hidden;margin:4px 0}
+.ll10 .binbar div{width:100%;background:#52738d}.ll10 .binbar .high{background:#087e81}
+.ll10 .binbar .medium{background:#d28c37}
+.ll10 .bin strong,.ll10 .bin small{font-variant-numeric:tabular-nums;font-size:12px;color:var(--ink)}
+.ll10 .callout{background:#edf7f6;border-left:4px solid var(--teal);padding:12px 14px;margin-top:13px;font-size:14px}
+.ll10 .checktable{width:100%;border-collapse:collapse;margin-top:12px}
+.ll10 .checktable th,.ll10 .checktable td{padding:10px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.ll10 .checktable th{font-size:13px;color:var(--muted)}
+.ll10 .checktable td:last-child{color:#126860;font-weight:700}
+.ll10 .bullets{padding-left:21px;margin-bottom:0}.ll10 .bullets li{margin:8px 0}
+.ll10 .foot{font-size:13px;color:var(--muted);margin-top:17px}
+@media(max-width:800px){.ll10 .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ll10 .grid{grid-template-columns:1fr}
+.ll10 .body{padding:12px}.ll10 .hero{padding:24px}.ll10 .card{padding:15px}}
+@media(max-width:410px){.ll10 .barrow{grid-template-columns:minmax(76px,1fr) minmax(50px,1.4fr) 54px;gap:5px;font-size:13px}
+.ll10 .matrix td,.ll10 .matrix th{padding:6px;font-size:11px}.ll10 .matrix strong{font-size:20px}
+.ll10 .hist{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:12px}.ll10 .binbar{height:100px}}
+@media print{.ll10 .card{break-inside:avoid}.ll10 .body{background:white;padding:10px}.ll10 .hero{print-color-adjust:exact}}
+</style>
+<div class="ll10">
+<header class="hero"><div class="eyebrow">LeadLoom AI · Week 10</div>
+<h1>Threshold performance and sales prioritization</h1>
+<p>IndiaMART B2B client context · synthetic historical outcomes and unlabelled scoring batch.
+Fixed, previously trained model; no tuning on the test cohort.</p></header>
+<div class="body"><span class="badge">PASS · Numerical acceptance criteria</span>
+<div class="kpis"><div class="card kpi"><div class="label">Test false-positive rate</div><div class="value">8.85%</div><div class="sub">Strict requirement: &lt;25%</div></div><div class="card kpi"><div class="label">Margin below limit</div><div class="value">16.15 pp</div><div class="sub">Percentage points</div></div><div class="card kpi"><div class="label">Test ROC-AUC</div><div class="value">0.7972</div><div class="sub">Required: ≥0.72</div></div><div class="card kpi"><div class="label">Fixed score cutoff</div><div class="value">60</div><div class="sub">Inclusive: score ≥60</div></div></div>
+<div class="grid">
+<section class="card"><h2>Does score 60 satisfy the false-positive limit?</h2>
+<p class="sub">Historical validation and held-out test cohorts. Vertical line marks the strict 25% boundary.</p>
+<div class="barrow"><span>Validation</span><div class="track" role="img" aria-label="Validation: 6.63%"><span class="fill navy" style="width:6.62847791%"></span><span class="target" title="25% maximum boundary"></span></div><span class="n">6.63%</span></div>
+<div class="barrow"><span>Held-out test</span><div class="track" role="img" aria-label="Held-out test: 8.85%"><span class="fill " style="width:8.85245902%"></span><span class="target" title="25% maximum boundary"></span></div><span class="n">8.85%</span></div>
+<div class="axis"><span>0%</span><span>100%</span></div>
+<div class="callout"><strong>108 false positives out of 1,220 actual non-converters.</strong>
+Test FPR = 108 ÷ 1,220 = 8.8525%.</div></section>
+<section class="card"><h2>Which historical decisions were correct or missed?</h2>
+<p class="sub">2,018 labelled test leads · rows are actual outcomes; columns are predicted decisions.</p>
+<table class="matrix" aria-label="Historical test confusion matrix"><thead>
+<tr><th scope="col">Actual outcome</th><th scope="col">Not high<br>score &lt;60</th><th scope="col">High<br>score ≥60</th></tr></thead><tbody>
+<tr><th scope="row">Did not convert</th><td class="good"><strong>1,112</strong>True negative</td>
+<td class="warn"><strong>108</strong>False positive</td></tr>
+<tr><th scope="row">Converted</th><td class="warn"><strong>450</strong>False negative</td>
+<td class="good"><strong>348</strong>True positive</td></tr>
+</tbody></table>
+<p class="sub">Actual conversions: 798. Predicted high: 456.</p></section>
+<section class="card full"><h2>What is the business trade-off at the fixed cutoff?</h2>
+<p class="sub">Historical test rates with different denominators; the cutoff stays at 60.</p>
+<div class="barrow"><span>Precision</span><div class="track" role="img" aria-label="Precision: 76.32%"><span class="fill " style="width:76.31578947%"></span></div><span class="n">76.32%</span></div>
+<div class="barrow"><span>Recall</span><div class="track" role="img" aria-label="Recall: 43.61%"><span class="fill navy" style="width:43.60902256%"></span></div><span class="n">43.61%</span></div>
+<div class="barrow"><span>Specificity</span><div class="track" role="img" aria-label="Specificity: 91.15%"><span class="fill " style="width:91.14754098%"></span></div><span class="n">91.15%</span></div>
+<div class="barrow"><span>False-negative rate</span><div class="track" role="img" aria-label="False-negative rate: 56.39%"><span class="fill orange" style="width:56.39097744%"></span></div><span class="n">56.39%</span></div>
+<div class="callout">Precision: 348 / 456 predicted high were actual conversions.
+Recall: 348 / 798 actual conversions were identified.
+The 450 missed conversions (56.39%) justify a follow-up pathway for lower-scoring leads.</div>
+</section>
+<section class="card"><h2>How large is the proposed new-lead priority queue?</h2>
+<p class="sub">5,000 unlabelled leads. These are model scores only, not confirmed conversions.</p>
+<div class="stack" role="img" aria-label="New-lead priority distribution"><div class="seg high" style="width:22.22000000%" title="High: 1,111 (22.22%)"></div><div class="seg medium" style="width:20.68000000%" title="Medium: 1,034 (20.68%)"></div><div class="seg low" style="width:57.10000000%" title="Low: 2,855 (57.10%)"></div></div>
+<ul class="legend"><li><span class="swatch high"></span><span>High | score ≥ 60</span><strong>1,111 (22.22%)</strong></li><li><span class="swatch medium"></span><span>Medium | 40 ≤ score &lt; 60</span><strong>1,034 (20.68%)</strong></li><li><span class="swatch low"></span><span>Low | score &lt; 40</span><strong>2,855 (57.10%)</strong></li></ul>
+<div class="callout">The high-priority queue is 1,111 leads (22.22%).
+The score-40 boundary is an operational proposal, not an acceptance criterion.</div></section>
+<section class="card"><h2>Where do the new lead scores concentrate?</h2>
+<p class="sub">Count by 10-point score bin. The last bin includes score 100.</p>
+<div class="hist"><div class="bin"><strong>277</strong><div class="binbar" role="img" aria-label="Score 0 to 10: 277 leads"><div class="low" style="height:29.78494624%"></div></div><small>0–10</small></div><div class="bin"><strong>930</strong><div class="binbar" role="img" aria-label="Score 10 to 20: 930 leads"><div class="low" style="height:100.00000000%"></div></div><small>10–20</small></div><div class="bin"><strong>906</strong><div class="binbar" role="img" aria-label="Score 20 to 30: 906 leads"><div class="low" style="height:97.41935484%"></div></div><small>20–30</small></div><div class="bin"><strong>742</strong><div class="binbar" role="img" aria-label="Score 30 to 40: 742 leads"><div class="low" style="height:79.78494624%"></div></div><small>30–40</small></div><div class="bin"><strong>577</strong><div class="binbar" role="img" aria-label="Score 40 to 50: 577 leads"><div class="medium" style="height:62.04301075%"></div></div><small>40–50</small></div><div class="bin"><strong>457</strong><div class="binbar" role="img" aria-label="Score 50 to 60: 457 leads"><div class="medium" style="height:49.13978495%"></div></div><small>50–60</small></div><div class="bin"><strong>313</strong><div class="binbar" role="img" aria-label="Score 60 to 70: 313 leads"><div class="high" style="height:33.65591398%"></div></div><small>60–70</small></div><div class="bin"><strong>244</strong><div class="binbar" role="img" aria-label="Score 70 to 80: 244 leads"><div class="high" style="height:26.23655914%"></div></div><small>70–80</small></div><div class="bin"><strong>274</strong><div class="binbar" role="img" aria-label="Score 80 to 90: 274 leads"><div class="high" style="height:29.46236559%"></div></div><small>80–90</small></div><div class="bin"><strong>280</strong><div class="binbar" role="img" aria-label="Score 90 to 100: 280 leads"><div class="high" style="height:30.10752688%"></div></div><small>90–100</small></div></div>
+<p class="sub">Mean score: 40.81; range 1.96–98.95.
+Teal bins are scores ≥60.</p></section>
+<section class="card full"><h2>Acceptance evidence and scope</h2>
+<table class="checktable"><thead><tr><th>Criterion / check</th><th>Reproducible evidence</th><th>Status</th></tr></thead><tbody>
+<tr><td>False-positive rate &lt;25% at score 60</td><td>8.8525%; held-out test n=2,018</td><td>Met</td></tr>
+<tr><td>Consistent frozen model</td><td>Model, source, database hashes verified; Week 4 metrics reconciled</td><td>Met</td></tr>
+<tr><td>New lead scoring reference cohort</td><td>5,000 unique IDs; existing CRM export reconciled</td><td>Met</td></tr>
+<tr><td>Model AUC ≥0.72 (related project criterion)</td><td>0.797205 on the same labelled test cohort</td><td>Met</td></tr>
+</tbody></table>
+<h3 style="margin-top:16px">Interpretation and recommended next steps</h3><ul class="bullets">
+<li>Start a controlled, capacity-aware pilot for high-priority leads; measure actual outcomes before claiming lift.</li>
+<li>Retain a medium/low-priority nurture path rather than treating score below 60 as an automatic rejection.</li>
+<li>Verify engagement-feature availability at prediction time, then monitor observed FPR, recall and calibration.</li>
+</ul><p class="sub">Synthetic data cannot establish real-world IndiaMART performance. The new-lead dataset has no observed conversion outcomes;
+AUC, FPR, accuracy, precision and recall are not calculated on that batch.</p></section></div>
+<p class="foot">Evidence: week-10/reports/frozen_model_validation.json. Historical: p207_leads.csv.
+Operational scoring: p207_new_leads_to_score.csv. Inputs retained locally; no row-level records in this report.</p>
+</div></div></body></html>

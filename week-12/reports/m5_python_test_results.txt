@@ -1,0 +1,13 @@
+test_bad_probability_and_priority (test_final_dashboard.DashboardTests.test_bad_probability_and_priority) ... ok
+test_filter_cube_reconciles_all_dimensions (test_final_dashboard.DashboardTests.test_filter_cube_reconciles_all_dimensions) ... ok
+test_html_render_and_identifier_protection (test_final_dashboard.DashboardTests.test_html_render_and_identifier_protection) ... ok
+test_partition_all_priority_cohorts (test_final_dashboard.DashboardTests.test_partition_all_priority_cohorts) ... ok
+test_roc_area_and_monotonicity (test_final_dashboard.DashboardTests.test_roc_area_and_monotonicity) ... ok
+test_safe_script_json (test_final_dashboard.DashboardTests.test_safe_script_json) ... ok
+test_small_group_score_mean_is_suppressed (test_final_dashboard.DashboardTests.test_small_group_score_mean_is_suppressed) ... ok
+test_threshold_and_bins (test_final_dashboard.DashboardTests.test_threshold_and_bins) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
