@@ -1,0 +1,10 @@
+test_actual_crm_integrity (test_scoring.ScoringTests.test_actual_crm_integrity) ... ok
+test_invalid_probability (test_scoring.ScoringTests.test_invalid_probability) ... ok
+test_notebook_has_evidence_output (test_scoring.ScoringTests.test_notebook_has_evidence_output) ... ok
+test_priority_boundaries (test_scoring.ScoringTests.test_priority_boundaries) ... ok
+test_rank_ties_are_deterministic (test_scoring.ScoringTests.test_rank_ties_are_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.048s
+
+OK

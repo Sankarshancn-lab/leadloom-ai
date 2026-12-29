@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeadLoom AI | Sales intelligence</title>
+<style>
+:root{color-scheme:light;--ink:#152b3a;--muted:#536b77;--nav:#123b47;--accent:#087f83;--border:#dce7ea;--bg:#f2f6f7}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+header{background:var(--nav);color:white;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:22px;font-weight:750;letter-spacing:-.6px}.brand em{font-style:normal;color:#70ded4}.sub{font-size:12px;color:#c4dfdf}nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:13px}nav a:hover{text-decoration:underline}main{max-width:1280px;margin:auto;padding:28px 24px 48px}h1{margin:0 0 5px;font-size:30px;letter-spacing:-.7px}h2{font-size:20px;margin:0 0 14px;letter-spacing:-.2px}h3{font-size:16px;margin:0 0 8px}p{margin:5px 0 14px}.muted{color:var(--muted);font-size:13px}.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:22px;flex-wrap:wrap}.control{background:white;border:1px solid var(--border);border-radius:8px;padding:10px 14px;display:flex;align-items:center;gap:12px}select{font:inherit;border:1px solid #b9cdd2;border-radius:5px;padding:7px;background:#fff;color:var(--ink)}select:focus-visible,a:focus-visible{outline:3px solid #e8ab47;outline-offset:3px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 22px}.kpi,.panel{background:white;border:1px solid var(--border);border-radius:11px;padding:18px}.kpi span{display:block;color:var(--muted);font-size:13px;font-weight:600}.kpi strong{display:block;font-size:30px;color:#075f68;margin:5px 0;letter-spacing:-.6px}.row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}.statline{display:grid;grid-template-columns:81px 1fr 64px;gap:10px;align-items:center;margin:11px 0;font-size:13px}.statline strong{text-align:right;font-variant-numeric:tabular-nums}.statline i{border-radius:4px;display:block;height:17px;background:#e8f0f2;overflow:hidden}.statline b{display:block;height:100%;background:var(--accent);border-radius:4px}.statline:nth-child(2) b{background:#d49a39}.statline:nth-child(3) b{background:#7c97a2}#bins .statline b{background:var(--accent)}.section{margin:28px 0 12px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--border)}th{background:#eef5f6;color:#234b56;font-size:12px}td:nth-child(n+2),th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}td:first-child{white-space:nowrap}.metricgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{padding:12px;background:#eff6f6;border-radius:7px}.metric b{display:block;font-size:25px;color:#12606b}.note{background:#fff7e7;border:1px solid #efd7a6;border-left:5px solid #bf7b15;padding:16px 18px;border-radius:8px;margin:22px 0}.note strong{color:#835313}footer{padding:15px 0;color:var(--muted);font-size:12px;border-top:1px solid var(--border)}@media(max-width:760px){main{padding:20px 13px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:1fr}.kpi strong{font-size:25px}h1{font-size:25px}.control{width:100%}.control select{max-width:65%}}@media print{header{background:white;color:#152b3a}nav,.control{display:none}.row,.panel,.kpis{break-inside:avoid}.statline b{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style></head>
+<body>
+<header><div><div class="brand">LeadLoom <em>AI</em></div><div class="sub">IndiaMART B2B · Sales intelligence</div></div><nav aria-label="Sections"><a href="#scoring">Scoring</a><a href="#segments">Segments</a><a href="#model">Model evidence</a></nav></header>
+<main>
+<section class="intro" id="scoring"><div><h1>Lead prioritization overview</h1><p class="muted">Scored batch · Synthetic data · Dashboard v1</p></div>
+<div class="control"><label for="industry">Industry</label><select id="industry">{{OPTIONS}}</select></div></section>
+<div class="kpis" aria-live="polite"><div class="kpi"><span>Scored leads</span><strong id="total">{{TOTAL}}</strong><div class="muted">Unique CRM IDs</div></div><div class="kpi"><span>High priority</span><strong id="high">{{HIGH}}</strong><div class="muted">Score ≥ 60</div></div><div class="kpi"><span>Mean lead score</span><strong id="mean">{{MEAN}}</strong><div class="muted">Scale: 0–100</div></div><div class="kpi"><span>High priority share</span><strong id="highshare">{{HIGH_SHARE}}</strong><div class="muted">Selected cohort</div></div></div>
+<div class="row"><section class="panel"><h2>Who should the sales team review first?</h2><p class="muted">High ≥60 · Medium 40–&lt;60 · Low &lt;40</p><div id="priorities">{{PRIORITY}}</div><p class="muted">Priority is a routing suggestion, not an observed conversion. The 40 boundary is provisional.</p></section><section class="panel"><h2>How are predicted scores distributed?</h2><p class="muted">Number of leads per 10-point score band · bar scale relative to largest band</p><div id="bins">{{BINS}}</div></section></div>
+<section class="panel" id="segments"><h2>Which industries contain high-priority volume?</h2><p class="muted">All-industry comparison (not affected by the cohort filter).</p><div class="tablewrap"><table><thead><tr><th>Industry</th><th>Scored leads</th><th>Mean score</th><th>High priority</th></tr></thead><tbody>{{INDUSTRIES}}</tbody></table></div></section>
+<h2 class="section" id="model">Historical context and model evidence</h2><div class="row"><section class="panel"><h3>Observed historical results</h3><p class="muted">12-month labeled cohort · actual outcomes</p><div class="metricgrid"><div class="metric"><b>{{OBS_LEADS}}</b>Leads</div><div class="metric"><b>{{OBS_CONV}}</b>Converted</div><div class="metric"><b>{{OBS_RATE}}</b>Conversion rate</div></div></section>
+<section class="panel"><h3>Held-out test model</h3><p class="muted">2,018 test records · fixed threshold 60</p><div class="metricgrid"><div class="metric"><b>{{AUC}}</b>ROC-AUC · target ≥0.72</div><div class="metric"><b>{{FPR}}</b>False-positive rate · target &lt;25%</div><div class="metric"><b>{{RECALL}}</b>Recall</div><div class="metric"><b>{{PRECISION}}</b>Precision</div></div></section></div>
+<section class="panel"><h2>What inputs contribute to ranking?</h2><div class="tablewrap"><table><thead><tr><th>Feature</th><th>Validation AUC drop after shuffling</th></tr></thead><tbody>{{IMPORTANCE}}</tbody></table></div><p class="muted">Permutation importance indicates predictive contribution, not causal effects.</p></section>
+<div class="note"><strong>Deployment limitation</strong><p>New lead outcomes are unknown. The model uses synthetic data; confirm RFQ count, response time and website visits are measured before scoring. Use the high-priority queue for review, not automatic rejection of other leads.</p></div>
+<footer>LeadLoom AI · Sankarshan C N · Cynaris Solutions · Week 09 · Aggregate-only evidence · No model retraining</footer>
+</main>
+<script id="cohort-data" type="application/json">{{PAYLOAD}}</script>
+<script>
+"use strict";
+const cohorts=JSON.parse(document.getElementById("cohort-data").textContent);
+const number=new Intl.NumberFormat("en-IN");
+const get=id=>document.getElementById(id);
+function bars(id, values, max){
+ const box=get(id);box.replaceChildren();
+ values.forEach(([label,count])=>{
+  const row=document.createElement("div");row.className="statline";
+  const text=document.createElement("span");text.textContent=label;
+  const track=document.createElement("i");const fill=document.createElement("b");
+  fill.style.width=(max?100*count/max:0)+"%";track.append(fill);
+  const value=document.createElement("strong");value.textContent=number.format(count);
+  row.append(text,track,value);box.append(row);
+ });
+}
+function applyFilter(name){
+ const r=cohorts.find(x=>x.name===name)||cohorts[0];
+ get("total").textContent=number.format(r.leads);get("high").textContent=number.format(r.priority_counts.High);
+ get("mean").textContent=r.mean_score.toFixed(1);get("highshare").textContent=(100*r.priority_counts.High/r.leads).toFixed(1)+"%";
+ bars("priorities",Object.entries(r.priority_counts),r.leads);
+ bars("bins",r.score_bins.map(x=>[x.label,x.count]),Math.max(...r.score_bins.map(x=>x.count)));
+}
+get("industry").addEventListener("change",e=>applyFilter(e.target.value));
+</script></body></html>

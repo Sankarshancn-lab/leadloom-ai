@@ -1,0 +1,48 @@
+{
+  "notebook_checks_met": true,
+  "raw_reconciliation": {
+    "leads": 12000,
+    "converted": 4773,
+    "conversion_rate": 0.39775
+  },
+  "dashboard_generated": true,
+  "checks": [
+    {
+      "check": "Two historical headline counts reconcile raw-to-SQL",
+      "status": "met",
+      "evidence": "Week 8 narrative_metrics.json, historical_observed and raw_reconciliation"
+    },
+    {
+      "check": "5,000 CRM scores and priorities reconcile",
+      "status": "met",
+      "evidence": "Week 7 crm_export_evidence.json; Week 8 scoring_predicted"
+    },
+    {
+      "check": "Model criteria and feature importance match frozen model",
+      "status": "met",
+      "evidence": "Week 4 model_metrics.json; Week 5 feature_importance.json"
+    },
+    {
+      "check": "Observed vs predicted metrics and assumptions distinguished",
+      "status": "met",
+      "evidence": "Week 9 notebook and dashboard limitations"
+    },
+    {
+      "check": "Notebook with reproducible SQL code and business narrative",
+      "status": "met",
+      "evidence": "Week 9 notebook; generated code cell outputs"
+    },
+    {
+      "check": "Dashboard v1 with aggregate KPIs and industry filter",
+      "status": "met",
+      "evidence": "reports/dashboard_v1.html; automated aggregation and HTML checks"
+    },
+    {
+      "check": "External peer heuristic review and logged actual feedback",
+      "status": "pending",
+      "evidence": "docs/peer_review_form.md requires one real peer"
+    }
+  ],
+  "peer_review_complete": false,
+  "note": "Dashboard published as local static HTML; GitHub push and real peer review remain pending."
+}

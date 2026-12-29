@@ -1,0 +1,9 @@
+test_embedded_cohorts_equal_evidence (test_dashboard.DashboardTests.test_embedded_cohorts_equal_evidence) ... ok
+test_final_notebook_and_pending_peer (test_dashboard.DashboardTests.test_final_notebook_and_pending_peer) ... ok
+test_kpis_present (test_dashboard.DashboardTests.test_kpis_present) ... ok
+test_no_unresolved_tokens_or_raw_ids (test_dashboard.DashboardTests.test_no_unresolved_tokens_or_raw_ids) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.024s
+
+OK

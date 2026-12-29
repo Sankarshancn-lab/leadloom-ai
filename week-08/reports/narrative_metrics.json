@@ -1,0 +1,602 @@
+{
+  "historical_observed": {
+    "leads": 12000,
+    "converted": 4773,
+    "conversion_rate": 0.39775
+  },
+  "raw_reconciliation": {
+    "leads": 12000,
+    "converted": 4773,
+    "conversion_rate": 0.39775
+  },
+  "scoring_predicted": {
+    "name": "All industries",
+    "leads": 5000,
+    "mean_score": 40.81292644633901,
+    "min_score": 1.956070664664,
+    "max_score": 98.94888430882,
+    "priority_counts": {
+      "High": 1111,
+      "Medium": 1034,
+      "Low": 2855
+    },
+    "score_bins": [
+      {
+        "label": "0\u201310",
+        "count": 277
+      },
+      {
+        "label": "10\u201320",
+        "count": 930
+      },
+      {
+        "label": "20\u201330",
+        "count": 906
+      },
+      {
+        "label": "30\u201340",
+        "count": 742
+      },
+      {
+        "label": "40\u201350",
+        "count": 577
+      },
+      {
+        "label": "50\u201360",
+        "count": 457
+      },
+      {
+        "label": "60\u201370",
+        "count": 313
+      },
+      {
+        "label": "70\u201380",
+        "count": 244
+      },
+      {
+        "label": "80\u201390",
+        "count": 274
+      },
+      {
+        "label": "90\u2013100",
+        "count": 280
+      }
+    ]
+  },
+  "priority_summary": [
+    {
+      "priority": "High",
+      "leads": 1111,
+      "mean_score": 79.51197210655415
+    },
+    {
+      "priority": "Medium",
+      "leads": 1034,
+      "mean_score": 49.278893682216605
+    },
+    {
+      "priority": "Low",
+      "leads": 2855,
+      "mean_score": 22.687374834991743
+    }
+  ],
+  "industry_summary": [
+    {
+      "industry": "Agriculture",
+      "leads": 509,
+      "mean_score": 38.61372839458614,
+      "high_priority": 97
+    },
+    {
+      "industry": "Construction",
+      "leads": 975,
+      "mean_score": 41.04944010746878,
+      "high_priority": 218
+    },
+    {
+      "industry": "Healthcare",
+      "leads": 510,
+      "mean_score": 43.13872280319247,
+      "high_priority": 138
+    },
+    {
+      "industry": "Manufacturing",
+      "leads": 1972,
+      "mean_score": 40.89731944032581,
+      "high_priority": 428
+    },
+    {
+      "industry": "Retail",
+      "leads": 1034,
+      "mean_score": 40.3643885958588,
+      "high_priority": 230
+    }
+  ],
+  "company_size_summary": [
+    {
+      "company_size": "Medium",
+      "leads": 1036,
+      "mean_score": 52.465993020989565,
+      "high_priority": 370
+    },
+    {
+      "company_size": "Micro",
+      "leads": 1959,
+      "mean_score": 38.19999069786691,
+      "high_priority": 365
+    },
+    {
+      "company_size": "Small",
+      "leads": 2005,
+      "mean_score": 37.34467914455292,
+      "high_priority": 376
+    }
+  ],
+  "enquiry_type_summary": [
+    {
+      "enquiry_type": "Bulk quote",
+      "leads": 1490,
+      "mean_score": 53.288274869094906,
+      "high_priority": 543
+    },
+    {
+      "enquiry_type": "Partnership",
+      "leads": 505,
+      "mean_score": 33.80635510606141,
+      "high_priority": 79
+    },
+    {
+      "enquiry_type": "Product info",
+      "leads": 2001,
+      "mean_score": 35.95122891519446,
+      "high_priority": 320
+    },
+    {
+      "enquiry_type": "Sample request",
+      "leads": 1004,
+      "mean_score": 35.51243455067582,
+      "high_priority": 169
+    }
+  ],
+  "industry_cohorts": [
+    {
+      "name": "All industries",
+      "leads": 5000,
+      "mean_score": 40.81292644633901,
+      "min_score": 1.956070664664,
+      "max_score": 98.94888430882,
+      "priority_counts": {
+        "High": 1111,
+        "Medium": 1034,
+        "Low": 2855
+      },
+      "score_bins": [
+        {
+          "label": "0\u201310",
+          "count": 277
+        },
+        {
+          "label": "10\u201320",
+          "count": 930
+        },
+        {
+          "label": "20\u201330",
+          "count": 906
+        },
+        {
+          "label": "30\u201340",
+          "count": 742
+        },
+        {
+          "label": "40\u201350",
+          "count": 577
+        },
+        {
+          "label": "50\u201360",
+          "count": 457
+        },
+        {
+          "label": "60\u201370",
+          "count": 313
+        },
+        {
+          "label": "70\u201380",
+          "count": 244
+        },
+        {
+          "label": "80\u201390",
+          "count": 274
+        },
+        {
+          "label": "90\u2013100",
+          "count": 280
+        }
+      ]
+    },
+    {
+      "name": "Agriculture",
+      "leads": 509,
+      "mean_score": 38.61372839458614,
+      "min_score": 3.590096497731,
+      "max_score": 98.530953168618,
+      "priority_counts": {
+        "High": 97,
+        "Medium": 114,
+        "Low": 298
+      },
+      "score_bins": [
+        {
+          "label": "0\u201310",
+          "count": 34
+        },
+        {
+          "label": "10\u201320",
+          "count": 108
+        },
+        {
+          "label": "20\u201330",
+          "count": 78
+        },
+        {
+          "label": "30\u201340",
+          "count": 78
+        },
+        {
+          "label": "40\u201350",
+          "count": 73
+        },
+        {
+          "label": "50\u201360",
+          "count": 41
+        },
+        {
+          "label": "60\u201370",
+          "count": 31
+        },
+        {
+          "label": "70\u201380",
+          "count": 21
+        },
+        {
+          "label": "80\u201390",
+          "count": 23
+        },
+        {
+          "label": "90\u2013100",
+          "count": 22
+        }
+      ]
+    },
+    {
+      "name": "Construction",
+      "leads": 975,
+      "mean_score": 41.04944010746878,
+      "min_score": 2.661922952854,
+      "max_score": 98.936293057795,
+      "priority_counts": {
+        "High": 218,
+        "Medium": 206,
+        "Low": 551
+      },
+      "score_bins": [
+        {
+          "label": "0\u201310",
+          "count": 60
+        },
+        {
+          "label": "10\u201320",
+          "count": 177
+        },
+        {
+          "label": "20\u201330",
+          "count": 179
+        },
+        {
+          "label": "30\u201340",
+          "count": 135
+        },
+        {
+          "label": "40\u201350",
+          "count": 109
+        },
+        {
+          "label": "50\u201360",
+          "count": 97
+        },
+        {
+          "label": "60\u201370",
+          "count": 62
+        },
+        {
+          "label": "70\u201380",
+          "count": 43
+        },
+        {
+          "label": "80\u201390",
+          "count": 52
+        },
+        {
+          "label": "90\u2013100",
+          "count": 61
+        }
+      ]
+    },
+    {
+      "name": "Healthcare",
+      "leads": 510,
+      "mean_score": 43.13872280319247,
+      "min_score": 1.956070664664,
+      "max_score": 98.94888430882,
+      "priority_counts": {
+        "High": 138,
+        "Medium": 103,
+        "Low": 269
+      },
+      "score_bins": [
+        {
+          "label": "0\u201310",
+          "count": 17
+        },
+        {
+          "label": "10\u201320",
+          "count": 89
+        },
+        {
+          "label": "20\u201330",
+          "count": 98
+        },
+        {
+          "label": "30\u201340",
+          "count": 65
+        },
+        {
+          "label": "40\u201350",
+          "count": 51
+        },
+        {
+          "label": "50\u201360",
+          "count": 52
+        },
+        {
+          "label": "60\u201370",
+          "count": 41
+        },
+        {
+          "label": "70\u201380",
+          "count": 41
+        },
+        {
+          "label": "80\u201390",
+          "count": 30
+        },
+        {
+          "label": "90\u2013100",
+          "count": 26
+        }
+      ]
+    },
+    {
+      "name": "Manufacturing",
+      "leads": 1972,
+      "mean_score": 40.89731944032581,
+      "min_score": 2.787038341087,
+      "max_score": 98.61540468581,
+      "priority_counts": {
+        "High": 428,
+        "Medium": 411,
+        "Low": 1133
+      },
+      "score_bins": [
+        {
+          "label": "0\u201310",
+          "count": 99
+        },
+        {
+          "label": "10\u201320",
+          "count": 363
+        },
+        {
+          "label": "20\u201330",
+          "count": 357
+        },
+        {
+          "label": "30\u201340",
+          "count": 314
+        },
+        {
+          "label": "40\u201350",
+          "count": 230
+        },
+        {
+          "label": "50\u201360",
+          "count": 181
+        },
+        {
+          "label": "60\u201370",
+          "count": 113
+        },
+        {
+          "label": "70\u201380",
+          "count": 99
+        },
+        {
+          "label": "80\u201390",
+          "count": 99
+        },
+        {
+          "label": "90\u2013100",
+          "count": 117
+        }
+      ]
+    },
+    {
+      "name": "Retail",
+      "leads": 1034,
+      "mean_score": 40.3643885958588,
+      "min_score": 2.83663818636,
+      "max_score": 98.637477674639,
+      "priority_counts": {
+        "High": 230,
+        "Medium": 200,
+        "Low": 604
+      },
+      "score_bins": [
+        {
+          "label": "0\u201310",
+          "count": 67
+        },
+        {
+          "label": "10\u201320",
+          "count": 193
+        },
+        {
+          "label": "20\u201330",
+          "count": 194
+        },
+        {
+          "label": "30\u201340",
+          "count": 150
+        },
+        {
+          "label": "40\u201350",
+          "count": 114
+        },
+        {
+          "label": "50\u201360",
+          "count": 86
+        },
+        {
+          "label": "60\u201370",
+          "count": 66
+        },
+        {
+          "label": "70\u201380",
+          "count": 40
+        },
+        {
+          "label": "80\u201390",
+          "count": 70
+        },
+        {
+          "label": "90\u2013100",
+          "count": 54
+        }
+      ]
+    }
+  ],
+  "test_metrics": {
+    "records": 2018,
+    "converted": 798,
+    "roc_auc": 0.7972051029212375,
+    "average_precision": 0.7347592514198995,
+    "brier_score": 0.1761267499998853,
+    "threshold": 0.6,
+    "accuracy": 0.7234886025768087,
+    "precision": 0.7631578947368421,
+    "recall": 0.43609022556390975,
+    "fpr": 0.08852459016393442,
+    "tn": 1112,
+    "fp": 108,
+    "fn": 450,
+    "tp": 348
+  },
+  "feature_importance": [
+    {
+      "feature": "rfq_count",
+      "mean_auc_drop": 0.17622570581014735,
+      "std_auc_drop": 0.008856742223493983,
+      "repeats": 10
+    },
+    {
+      "feature": "response_time_hours",
+      "mean_auc_drop": 0.05349145867430442,
+      "std_auc_drop": 0.005015633312066254,
+      "repeats": 10
+    },
+    {
+      "feature": "enquiry_type",
+      "mean_auc_drop": 0.04607963379705397,
+      "std_auc_drop": 0.004781168036461957,
+      "repeats": 10
+    },
+    {
+      "feature": "website_visits",
+      "mean_auc_drop": 0.025585362111292954,
+      "std_auc_drop": 0.0030901418447368055,
+      "repeats": 10
+    },
+    {
+      "feature": "company_size",
+      "mean_auc_drop": 0.018663972995090018,
+      "std_auc_drop": 0.0031949795119744166,
+      "repeats": 10
+    },
+    {
+      "feature": "industry",
+      "mean_auc_drop": -0.00014274754500822606,
+      "std_auc_drop": 0.0005936181847264827,
+      "repeats": 10
+    }
+  ],
+  "data_quality": {
+    "records": 5000,
+    "missing_by_column": {
+      "lead_id": 0,
+      "industry": 0,
+      "company_size": 0,
+      "enquiry_type": 0,
+      "response_time_hours": 0,
+      "rfq_count": 0,
+      "website_visits": 0
+    },
+    "duplicate_ids": 0,
+    "unseen_categories_vs_training": {
+      "industry": [],
+      "company_size": [],
+      "enquiry_type": []
+    },
+    "numeric": {
+      "response_time_hours": {
+        "min": 0.2,
+        "max": 54.05,
+        "mean": 12.493524000000003,
+        "train_iqr_lower": -14.39,
+        "train_iqr_upper": 38.650000000000006,
+        "iqr_flags": 17
+      },
+      "rfq_count": {
+        "min": 0.0,
+        "max": 7.0,
+        "mean": 1.6562,
+        "train_iqr_lower": -3.0,
+        "train_iqr_upper": 5.0,
+        "iqr_flags": 479
+      },
+      "website_visits": {
+        "min": 1.0,
+        "max": 30.0,
+        "mean": 15.5958,
+        "train_iqr_lower": -14.5,
+        "train_iqr_upper": 45.5,
+        "iqr_flags": 0
+      }
+    },
+    "sha256": "43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef",
+    "handling": "No rows imputed, deleted or capped. IQR flags are retained."
+  },
+  "model_sha256": "e5d07d0abed08cff7041f2d2947852694fd065eb3fc96ce77be3e1f306b9e779",
+  "export_sha256": "447ba9e4f60bb79a467f744732ab86348b247d6446b8c64c761a2e6c544e099b",
+  "source_reconciliation_passed": true,
+  "definitions": {
+    "conversion_rate": "Historical conversions / historical leads",
+    "lead_score": "100 \u00d7 estimated probability; not actual conversion",
+    "high_priority": "score >= 60",
+    "FPR": "FP / (FP + TN) on labeled test set",
+    "AUC": "Ranking discrimination on labeled test set"
+  },
+  "limitations": [
+    "Synthetic data; external validity not established.",
+    "New lead outcomes unavailable; no actual conversion rate for the scored batch.",
+    "Engagement features must be available before scoring; threshold 40 is proposed only."
+  ]
+}

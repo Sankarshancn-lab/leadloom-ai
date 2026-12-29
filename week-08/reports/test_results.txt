@@ -1,0 +1,10 @@
+test_all_cohorts_reconcile (test_narrative.NarrativeTests.test_all_cohorts_reconcile) ... ok
+test_industry_and_priority_counts (test_narrative.NarrativeTests.test_industry_and_priority_counts) ... ok
+test_notebook_sql_and_narrative (test_narrative.NarrativeTests.test_notebook_sql_and_narrative) ... ok
+test_raw_headlines (test_narrative.NarrativeTests.test_raw_headlines) ... ok
+test_recomputed_evidence (test_narrative.NarrativeTests.test_recomputed_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.125s
+
+OK

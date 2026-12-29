@@ -1,0 +1,76 @@
+{
+  "records": 5000,
+  "unique_ids": 5000,
+  "missing_ids": 0,
+  "score_min": 1.956070664664,
+  "score_max": 98.94888430882,
+  "score_mean": 40.81292644633901,
+  "priority_counts": {
+    "High": 1111,
+    "Medium": 1034,
+    "Low": 2855
+  },
+  "score_distribution": [
+    {
+      "label": "0\u201310",
+      "count": 277
+    },
+    {
+      "label": "10\u201320",
+      "count": 930
+    },
+    {
+      "label": "20\u201330",
+      "count": 906
+    },
+    {
+      "label": "30\u201340",
+      "count": 742
+    },
+    {
+      "label": "40\u201350",
+      "count": 577
+    },
+    {
+      "label": "50\u201360",
+      "count": 457
+    },
+    {
+      "label": "60\u201370",
+      "count": 313
+    },
+    {
+      "label": "70\u201380",
+      "count": 244
+    },
+    {
+      "label": "80\u201390",
+      "count": 274
+    },
+    {
+      "label": "90\u2013100",
+      "count": 280
+    }
+  ],
+  "source_fields_preserved": true,
+  "rank_validated": true,
+  "score_probability_reconciled": true,
+  "acceptance_5000_scored": true,
+  "export_sha256": "447ba9e4f60bb79a467f744732ab86348b247d6446b8c64c761a2e6c544e099b",
+  "model_sha256": "e5d07d0abed08cff7041f2d2947852694fd065eb3fc96ce77be3e1f306b9e779",
+  "database_sha256": "2b069c72476a8b90f43058038d03988dc525a92f47eb777d98066f5c2753958c",
+  "source_sha256": "43d93f4006e91690e6a8d2cb283cad7f6361b740363e728d17d163c9101408ef",
+  "source_unchanged": true,
+  "priority_policy": {
+    "High": "score >= 60",
+    "Medium": "40 <= score < 60",
+    "Low": "score < 40"
+  },
+  "score_definition": "100 \u00d7 logistic regression estimate of conversion probability",
+  "notes": [
+    "New leads have no outcomes; scores are predictions, not actual conversions.",
+    "40 is a proposed operational boundary, not an official client requirement.",
+    "Prediction-time feature availability has not been confirmed for live deployment.",
+    "No model retraining; existing Week 4 artifact and database verified."
+  ]
+}
